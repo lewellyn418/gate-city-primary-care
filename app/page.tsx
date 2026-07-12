@@ -53,11 +53,13 @@ export default function Page() {
               </Link>
             </div>
           </div>
-            <img
-              src="/doctor.jpg"
-              alt="Dr. M.B. Bakare"
-              style={{ width: '100%', height: '384px', objectFit: 'cover', borderRadius: '16px', boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }}
-            />
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#f8fafc', borderRadius: '16px', padding: '24px', boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }}>
+              <img
+                src="/doctor.jpg"
+                alt="Dr. M.B. Bakare"
+                style={{ maxHeight: '420px', maxWidth: '100%', objectFit: 'contain', borderRadius: '12px' }}
+              />
+            </div>
         </div>
       </section>
 
