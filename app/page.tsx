@@ -228,7 +228,7 @@ export default function Page() {
             <p style={{ margin: '0 0 4px 36px', fontSize: '16px' }}>3411 W. Wendover Avenue Suite D</p>
             <p style={{ margin: '0 0 16px 36px', fontSize: '16px' }}>Greensboro, NC 27407</p>
             <a href="https://www.google.com/maps/dir//Gate+City+Primary+Care+Center,+3411+W+Wendover+Ave+D,+Greensboro,+NC+27407/@35.8741537,-79.9528444,3654m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x88531bb009e1c5b1:0x1eef0e034f6135da!2m2!1d-79.8622704!2d36.0603741?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style={{ marginLeft: '36px', color: '#ffffff', textDecoration: 'underline', fontWeight: 500, fontSize: '16px' }}>
-              View on Map →
+              Click Here for Directions →
             </a>
           </div>
         </div>
