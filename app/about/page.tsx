@@ -11,14 +11,22 @@ export default function About() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
               <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }}>Gate City Primary Care</span>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px', display: 'none' }} className="sm:inline">Gate City Primary Care</span>
           </Link>
           
-          <div style={{ display: 'flex', gap: '32px' }}>
-            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Home</Link>
-            <Link href="/about" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>About</Link>
-            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Services</Link>
-            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Contact</Link>
+          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Home
+            </Link>
+            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              About
+            </Link>
+            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Services
+            </Link>
+            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Contact
+            </Link>
           </div>
 
           <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer' }}>
