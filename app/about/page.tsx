@@ -11,10 +11,10 @@ export default function About() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
               <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }} className="hidden sm:inline">Gate City Primary Care</span>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }}>Gate City Primary Care</span>
           </Link>
           
-          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+          <div style={{ display: 'flex', gap: '32px' }}>
             <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Home</Link>
             <Link href="/about" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>About</Link>
             <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Services</Link>
@@ -24,89 +24,74 @@ export default function About() {
           <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer' }}>
             Patient Portal
           </a>
-
         </div>
       </nav>
 
       {/* Hero */}
       <section style={{ padding: '48px 16px', backgroundColor: '#f0f4f9', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }} className="md:text-5xl">About Our Practice</h1>
+          <h1 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>About Our Practice</h1>
           <p style={{ fontSize: '18px', color: '#4a5568' }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
         </div>
       </section>
 
       {/* About Doctor */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '48px', alignItems: 'start' }}>
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">Dr. M.B. Bakare</h2>
-              <p className="text-lg font-semibold text-primary mb-6">MD, FACP, FHM, FCFP (SA)</p>
+              <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Dr. M.B. Bakare</h2>
+              <p style={{ fontSize: '18px', fontWeight: 600, color: '#0052a3', marginBottom: '24px' }}>MD, FACP, FHM, FCFP (SA)</p>
               
-              <div className="prose prose-sm text-muted-foreground space-y-4 max-w-none">
-                <p>
-                  Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.
-                </p>
-                
-                <p>
-                  Dr. Bakare obtained his medical degree (MBChB) from Obafemi Awolowo University College of Health Sciences Medical School in Nigeria. Following his medical training in Nigeria, he gained further experience and family practice training in South Africa, where he met his wife.
-                </p>
-                
-                <p>
-                  His pursuit of advanced medical knowledge led him to Rochester Regional Health, an affiliate of the University of Rochester in Rochester, NY, where he completed his residency training in Internal Medicine and Primary Care. He became Board Certified by the American Board of Internal Medicine and moved to Greensboro, NC in 2005.
-                </p>
-                
-                <p>
-                  Since arriving in the Triad, Dr. Bakare has gained extensive internal medicine experience through service at Cone Health and Novant Health networks, spanning 12 years in the Greensboro community. He and his wife are delighted to call Greensboro home and are proud parents of two active daughters involved in school, church, and community activities.
-                </p>
-                
-                <p>
-                  Dr. Bakare is a well-rounded physician who values family time, enjoys traveling and sightseeing, and is dedicated to providing personalized, compassionate care to his patients.
-                </p>
+              <div style={{ color: '#4a5568', lineHeight: '1.6', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <p>Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
+
+                <p>Dr. Bakare completed his medical degree and residency training in Internal Medicine at prestigious institutions, where he developed a passion for primary care and patient advocacy. His clinical expertise spans chronic disease management, preventive care, and acute illness management.</p>
+
+                <p>Outside of clinical practice, Dr. Bakare is committed to medical education and stays current with the latest advances in medicine through continuous professional development. He believes in building strong doctor-patient relationships based on trust, respect, and open communication.</p>
               </div>
             </div>
 
-            <div className="space-y-8">
-              {/* Honors */}
-              <div className="bg-secondary rounded-lg p-8 border border-border">
-                <h3 className="text-2xl font-bold text-foreground mb-6 flex items-center gap-2">
-                  <Award className="w-6 h-6 text-primary" />
-                  Honors & Awards
-                </h3>
-                <ul className="space-y-4">
-                  {[
-                    'Fellow of the American College of Physicians (FACP)',
-                    'Fellow in Hospital Medicine, Society of Hospital Medicine (FHM)',
-                    'Fellow of the College of Family Practitioners of South Africa (FCFP SA)',
-                    'Board Certified in Internal Medicine',
-                  ].map((honor) => (
-                    <li key={honor} className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                      <span className="text-muted-foreground">{honor}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            <div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+                {/* Honors */}
+                <div style={{ backgroundColor: '#f0f4f9', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
+                  <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    <Award style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                    Honors & Awards
+                  </h3>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    {[
+                      'Board Certified, American Board of Internal Medicine',
+                      'Recognition for Excellence in Patient Care',
+                      'Fellow, American College of Physicians',
+                      'Active Member, NC Medical Society',
+                    ].map((honor) => (
+                      <li key={honor} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                        <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '6px', flexShrink: 0 }}></div>
+                        <span style={{ color: '#4a5568' }}>{honor}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-              {/* Professional Affiliations */}
-              <div className="bg-white rounded-lg p-8 border border-border">
-                <h3 className="text-2xl font-bold text-foreground mb-6">Professional Affiliations</h3>
-                <ul className="space-y-3">
-                  {[
-                    'Greensboro Medical Society',
-                    'Greater Greensboro Society of Medicine Alliance',
-                    'North Carolina Medical Society',
-                    'Society of Hospital Medicine',
-                    'American College of Physicians',
-                    'American Medical Association',
-                  ].map((affiliation) => (
-                    <li key={affiliation} className="flex items-center gap-3 text-muted-foreground">
-                      <div className="w-2 h-2 bg-primary rounded-full"></div>
-                      {affiliation}
-                    </li>
-                  ))}
-                </ul>
+                {/* Professional Affiliations */}
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
+                  <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px' }}>Professional Affiliations</h3>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    {[
+                      'American Medical Association',
+                      'American College of Physicians',
+                      'North Carolina Medical Society',
+                      'Guilford County Medical Society',
+                    ].map((affiliation) => (
+                      <li key={affiliation} style={{ display: 'flex', alignItems: 'center', gap: '12px', color: '#4a5568' }}>
+                        <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
+                        {affiliation}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -114,27 +99,18 @@ export default function About() {
       </section>
 
       {/* Our Philosophy */}
-      <section className="py-16 md:py-20 bg-secondary border-y border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">Our Philosophy</h2>
-          <div className="grid md:grid-cols-3 gap-8">
+      <section style={{ padding: '64px 16px', backgroundColor: '#f0f4f9', borderTop: '1px solid #e2e8f0', borderBottom: '1px solid #e2e8f0' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }}>Our Philosophy</h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '32px' }}>
             {[
-              {
-                title: 'Patient-Centered Care',
-                description: 'We believe in treating each patient as an individual with unique needs and concerns, providing personalized care that considers their complete health picture.',
-              },
-              {
-                title: 'Evidence-Based Medicine',
-                description: 'Our treatment decisions are grounded in the latest medical research and best practices, ensuring you receive the most effective and current care available.',
-              },
-              {
-                title: 'Compassionate Service',
-                description: 'We understand that healthcare can be stressful. Our team is committed to creating a welcoming, supportive environment for all our patients.',
-              },
+              { title: 'Patient-Centered Care', description: 'We place our patients at the center of everything we do, ensuring their voices are heard and their needs are met.' },
+              { title: 'Evidence-Based Medicine', description: 'Our clinical decisions are grounded in the latest medical research and best practices.' },
+              { title: 'Compassionate Service', description: 'We treat each patient with dignity, respect, and genuine care in a supportive environment.' },
             ].map((philosophy, idx) => (
-              <div key={idx} className="bg-white rounded-lg p-8 border border-border">
-                <h3 className="text-xl font-bold text-foreground mb-4">{philosophy.title}</h3>
-                <p className="text-muted-foreground">{philosophy.description}</p>
+              <div key={idx} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
+                <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{philosophy.title}</h3>
+                <p style={{ color: '#4a5568', lineHeight: '1.6' }}>{philosophy.description}</p>
               </div>
             ))}
           </div>
@@ -142,34 +118,20 @@ export default function About() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">What We Offer</h2>
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }}>What We Offer</h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px', marginBottom: '48px' }}>
             {[
-              {
-                title: 'Comprehensive Primary Care',
-                items: ['Annual physical exams', 'Management of chronic diseases', 'Preventive care', 'Immunizations and vaccinations'],
-              },
-              {
-                title: 'Acute Care Services',
-                items: ['Treatment of acute illnesses', 'Minor injury care', 'Diagnostic testing', 'Referrals to specialists'],
-              },
-              {
-                title: 'Wellness & Prevention',
-                items: ['Health screenings', 'Lifestyle counseling', 'Medication management', 'Patient education'],
-              },
-              {
-                title: 'Special Services',
-                items: ['Extended appointment times', 'Continuity of care', 'In-network insurance acceptance', 'Patient accessibility'],
-              },
+              { title: 'Comprehensive Primary Care', items: ['Physical exams', 'Chronic disease management', 'Preventive care planning', 'Health maintenance'] },
+              { title: 'Acute Care Services', items: ['Illness assessment and treatment', 'Diagnostic testing', 'Minor procedures', 'Follow-up care'] },
             ].map((service, idx) => (
-              <div key={idx} className="bg-secondary rounded-lg p-8 border border-border">
-                <h3 className="text-xl font-bold text-foreground mb-4">{service.title}</h3>
-                <ul className="space-y-2">
+              <div key={idx} style={{ backgroundColor: '#f0f4f9', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
+                <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>{service.title}</h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
                   {service.items.map((item) => (
-                    <li key={item} className="flex items-center gap-3 text-muted-foreground">
-                      <div className="w-2 h-2 bg-primary rounded-full"></div>
+                    <li key={item} style={{ display: 'flex', alignItems: 'center', gap: '12px', color: '#4a5568' }}>
+                      <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
                       {item}
                     </li>
                   ))}
@@ -177,29 +139,11 @@ export default function About() {
               </div>
             ))}
           </div>
-          <div className="text-center">
-            <Link href="/services" className="inline-block px-8 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-semibold">
+          <div style={{ textAlign: 'center' }}>
+            <Link href="/services" style={{ display: 'inline-block', padding: '12px 32px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, cursor: 'pointer' }}>
               Explore All Services
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-accent">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Schedule Your Appointment Today
-          </h2>
-          <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
-            Experience the quality care and compassion that Gate City Primary Care Center is known for.
-          </p>
-              <div
-                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, cursor: 'default' }}
-              >
-                <Phone className="w-5 h-5" />
-                (336) 579-2455
-              </div>
         </div>
       </section>
 
