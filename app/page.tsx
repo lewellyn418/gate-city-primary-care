@@ -202,7 +202,7 @@ export default function Page() {
           <p style={{ textAlign: 'center', color: '#4a5568', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
             We are in-network with most major insurance providers. If you do not see your insurance listed below, please don&apos;t hesitate to contact our office.
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: '16px' }}>
             {[
               { name: 'Blue Cross Blue Shield', logo: '/logos/blue-cross.png' },
               { name: 'United Healthcare', logo: '/logos/united-healthcare.png' },
@@ -211,9 +211,9 @@ export default function Page() {
               { name: 'Medicare', logo: '/logos/medicare.png' },
               { name: 'Medicaid', logo: '/logos/medicaid.png' },
             ].map((insurance) => (
-              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '12px', padding: '32px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '220px', boxShadow: '0 4px 12px rgba(0,0,0,0.08)' }}>
-                <img src={insurance.logo} alt={insurance.name} style={{ height: '100px', marginBottom: '16px', objectFit: 'contain' }} />
-                <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>{insurance.name}</p>
+              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '12px', padding: '16px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '160px', boxShadow: '0 4px 12px rgba(0,0,0,0.08)' }}>
+                <img src={insurance.logo} alt={insurance.name} style={{ height: '70px', marginBottom: '8px', objectFit: 'contain' }} />
+                <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '12px' }}>{insurance.name}</p>
               </div>
             ))}
           </div>
