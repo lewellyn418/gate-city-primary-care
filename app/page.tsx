@@ -220,6 +220,39 @@ export default function Page() {
         </div>
       </section>
 
+      {/* Practice Hours Section */}
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '32px' }} className="md:text-3xl">Practice Hours</h2>
+          
+          {/* Hours Table */}
+          <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '24px', marginBottom: '32px' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0', marginBottom: '20px' }}>
+              <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Monday - Friday</p>
+              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>9:00 AM - 6:00 PM</p>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Saturday - Sunday</p>
+              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>Closed</p>
+            </div>
+          </div>
+
+          {/* Location Card */}
+          <div style={{ backgroundColor: '#0052a3', borderRadius: '12px', padding: '32px', color: '#ffffff' }}>
+            <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '16px' }}>
+              <MapPin style={{ width: '24px', height: '24px', flexShrink: 0 }} />
+              <h3 style={{ fontSize: '20px', fontWeight: 'bold', margin: 0 }}>Location</h3>
+            </div>
+            <p style={{ margin: '0 0 8px 36px', fontSize: '16px', fontWeight: 500 }}>Wendover Office Center</p>
+            <p style={{ margin: '0 0 4px 36px', fontSize: '16px' }}>3411 W. Wendover Avenue Suite D</p>
+            <p style={{ margin: '0 0 16px 36px', fontSize: '16px' }}>Greensboro, NC 27407</p>
+            <a href="https://www.google.com/maps/dir//Gate+City+Primary+Care+Center,+3411+W+Wendover+Ave+D,+Greensboro,+NC+27407/@35.8741537,-79.9528444,3654m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x88531bb009e1c5b1:0x1eef0e034f6135da!2m2!1d-79.8622704!2d36.0603741?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style={{ marginLeft: '36px', color: '#ffffff', textDecoration: 'underline', fontWeight: 500, fontSize: '16px' }}>
+              View on Map →
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section style={{ padding: '64px 16px', backgroundImage: 'linear-gradient(to right, #0052a3, #0284c7)', textAlign: 'center' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
