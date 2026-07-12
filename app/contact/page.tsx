@@ -111,7 +111,7 @@ export default function Contact() {
       {/* Contact Content */}
       <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '64px' }} className="md:grid-cols-2">
+          <div style={{ display: 'grid', gap: '64px' }} className="grid-cols-1 md:grid-cols-2">
             {/* Contact Info */}
             <div>
               <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '32px' }}>Get In Touch</h2>
