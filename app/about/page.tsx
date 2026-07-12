@@ -141,36 +141,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* Services Overview */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
-        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }}>What We Offer</h2>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px', marginBottom: '48px' }}>
-            {[
-              { title: 'Comprehensive Primary Care', items: ['Physical exams', 'Chronic disease management', 'Preventive care planning', 'Health maintenance'] },
-              { title: 'Acute Care Services', items: ['Illness assessment and treatment', 'Diagnostic testing', 'Minor procedures', 'Follow-up care'] },
-            ].map((service, idx) => (
-              <div key={idx} style={{ backgroundColor: '#f0f4f9', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
-                <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>{service.title}</h3>
-                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                  {service.items.map((item) => (
-                    <li key={item} style={{ display: 'flex', alignItems: 'center', gap: '12px', color: '#4a5568' }}>
-                      <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div style={{ textAlign: 'center' }}>
-            <Link href="/services" style={{ display: 'inline-block', padding: '12px 32px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, cursor: 'pointer' }}>
-              Explore All Services
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* Footer */}
       <footer style={{ backgroundColor: '#1a1a1a', color: '#ffffff', padding: '48px 16px' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto', marginBottom: '32px' }}>
