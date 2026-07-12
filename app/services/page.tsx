@@ -21,6 +21,10 @@ export default function Services() {
             <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Contact</Link>
           </div>
 
+          <a href="https://patient.gatecityprimarycarecenter.com" target="_blank" rel="noopener noreferrer" style={{ padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer' }}>
+            Patient Portal
+          </a>
+
         </div>
       </nav>
 

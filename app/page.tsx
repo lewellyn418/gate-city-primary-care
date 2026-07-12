@@ -29,6 +29,9 @@ export default function Page() {
             </Link>
           </div>
 
+          <a href="https://patient.gatecityprimarycarecenter.com" target="_blank" rel="noopener noreferrer" style={{ padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer' }}>
+            Patient Portal
+          </a>
 
         </div>
       </nav>
