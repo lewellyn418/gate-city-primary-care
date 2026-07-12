@@ -125,33 +125,7 @@ export default function Page() {
                 ))}
               </ul>
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a' }}>Practice Hours</h3>
-              <div style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '24px', border: '1px solid #e2e8f0' }}>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
-                  {[
-                    { day: 'Monday - Friday', time: '9:00 AM - 6:00 PM' },
-                    { day: 'Saturday - Sunday', time: 'Closed' },
-                  ].map((schedule) => (
-                    <div key={schedule.day} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '16px', borderBottom: '1px solid #e2e8f0' }}>
-                      <span style={{ fontWeight: 600, color: '#1a1a1a' }}>{schedule.day}</span>
-                      <span style={{ color: '#4a5568' }}>{schedule.time}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-              <div style={{ backgroundColor: '#0052a3', borderRadius: '8px', padding: '24px', color: '#ffffff' }}>
-                <h4 style={{ fontWeight: 'bold', marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  <MapPin style={{ width: '20px', height: '20px' }} />
-                  Location
-                </h4>
-                <p style={{ marginBottom: '8px', fontSize: '14px' }}>Wendover Office Center</p>
-                <p style={{ marginBottom: '16px', fontSize: '14px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
-                <a href="https://www.google.com/maps/dir//Gate+City+Primary+Care+Center,+3411+W+Wendover+Ave+D,+Greensboro,+NC+27407/@35.8741537,-79.9528444,3654m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x88531bb009e1c5b1:0x1eef0e034f6135da!2m2!1d-79.8622704!2d36.0603741?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style={{ color: '#ffffff', textDecoration: 'underline', cursor: 'pointer' }}>
-                  View on Map →
-                </a>
-              </div>
-            </div>
+
           </div>
         </div>
       </section>
