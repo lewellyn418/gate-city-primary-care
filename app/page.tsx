@@ -165,9 +165,6 @@ export default function Page() {
               >
                 <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{service.title}</h3>
                 <p style={{ color: '#4a5568', marginBottom: '24px' }}>{service.description}</p>
-                <Link href="/services" style={{ color: '#0052a3', fontWeight: 600, textDecoration: 'none', cursor: 'pointer' }}>
-                  Learn More →
-                </Link>
               </div>
             ))}
           </div>
