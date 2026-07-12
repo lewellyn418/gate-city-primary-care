@@ -54,7 +54,7 @@ export default function Page() {
 
       {/* Hero Section */}
       <section style={{ position: 'relative', overflow: 'hidden', backgroundColor: '#f0f4f9', padding: '80px 16px', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
-        <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '48px', alignItems: 'center' }} className="md:grid-cols-2">
+        <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gap: '48px', alignItems: 'center' }} className="grid-cols-1 md:grid-cols-2">
           <div>
             <h1 style={{ fontSize: '48px', fontWeight: 'bold', color: '#1a1a1a', lineHeight: 1.2, marginBottom: '24px' }} className="md:text-5xl">
               Quality Primary Care You Can Trust
@@ -68,7 +68,7 @@ export default function Page() {
               </Link>
             </div>
           </div>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#f8fafc', borderRadius: '16px', minHeight: '500px', overflow: 'hidden' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#f8fafc', borderRadius: '16px', minHeight: '300px', overflow: 'hidden' }} className="sm:min-h-[500px]">
               <img
                 src="/doctor.jpg"
                 alt="Dr. M.B. Bakare"
