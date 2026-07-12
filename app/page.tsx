@@ -53,12 +53,11 @@ export default function Page() {
               </Link>
             </div>
           </div>
-          <div style={{ position: 'relative', height: '384px', backgroundColor: 'rgba(226, 232, 240, 0.5)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundImage: 'linear-gradient(to bottom right, rgba(200, 220, 240, 0.3), transparent)' }}>
-            <div style={{ textAlign: 'center', color: '#94a3b8' }}>
-              <Heart style={{ width: '96px', height: '96px', margin: '0 auto 16px', opacity: 0.2 }} />
-              <p>Medical Professional</p>
-            </div>
-          </div>
+            <img
+              src="/doctor.jpg"
+              alt="Dr. M.B. Bakare"
+              style={{ width: '100%', height: '384px', objectFit: 'cover', borderRadius: '16px', boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }}
+            />
         </div>
       </section>
 
