@@ -122,7 +122,8 @@ export default function Contact() {
                   </div>
                   <div style={{ width: '100%' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Location</h3>
-                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '16px' }}>Greensboro, NC</p>
+                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '8px' }}>Wendover Office Center</p>
+                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '16px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
                     <img
                       src="/location-map.jpg"
                       alt="Gate City Primary Care Center Location Map"

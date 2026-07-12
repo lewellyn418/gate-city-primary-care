@@ -236,7 +236,8 @@ export default function About() {
               <span className="block text-gray-300 mb-2">
                 (336) 579-2455
               </span>
-              <p className="text-gray-300 text-sm">Greensboro, NC</p>
+              <p className="text-gray-300 text-sm">3411 W. Wendover Avenue Suite D</p>
+              <p className="text-gray-300 text-sm">Greensboro, NC 27407</p>
             </div>
             <div>
               <h4 className="font-bold mb-4">Hours</h4>

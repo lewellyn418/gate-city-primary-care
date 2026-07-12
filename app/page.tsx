@@ -129,7 +129,8 @@ export default function Page() {
                   <MapPin style={{ width: '20px', height: '20px' }} />
                   Location
                 </h4>
-                <p style={{ marginBottom: '16px' }}>Greensboro, NC</p>
+                <p style={{ marginBottom: '8px', fontSize: '14px' }}>Wendover Office Center</p>
+                <p style={{ marginBottom: '16px', fontSize: '14px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
                 <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'underline' }}>
                   View on Map →
                 </Link>
@@ -261,7 +262,8 @@ export default function Page() {
               <span style={{ display: 'block', color: 'rgba(255,255,255,0.7)', marginBottom: '8px' }}>
                 (336) 579-2455
               </span>
-              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Greensboro, NC</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>3411 W. Wendover Avenue Suite D</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Greensboro, NC 27407</p>
             </div>
             <div>
               <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Hours</h4>
