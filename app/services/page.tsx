@@ -1,292 +1,117 @@
 import Link from 'next/link'
-import { Heart, Phone, CheckCircle } from 'lucide-react'
+import { Heart, Phone } from 'lucide-react'
 
 export default function Services() {
   return (
-    <div className="min-h-screen bg-background">
+    <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-border shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex items-center justify-center w-8 h-8 bg-primary rounded-lg">
-                <Heart className="w-5 h-5 text-white" />
-              </div>
-              <span className="hidden sm:inline font-bold text-foreground text-lg">Gate City Primary Care</span>
-              <span className="sm:hidden font-bold text-foreground">GCPC</span>
-            </Link>
-            
-            <div className="hidden md:flex gap-8">
-              <Link href="/" className="text-foreground hover:text-primary transition-colors font-medium">
-                Home
-              </Link>
-              <Link href="/about" className="text-foreground hover:text-primary transition-colors font-medium">
-                About
-              </Link>
-              <Link href="/services" className="text-foreground text-primary font-medium">
-                Services
-              </Link>
-              <Link href="/contact" className="text-foreground hover:text-primary transition-colors font-medium">
-                Contact
-              </Link>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', boxShadow: '0 1px 3px rgba(0,0,0,0.1)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '64px' }}>
+          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
+              <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-
-            <a href="tel:336-579-2455" className="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium">
-              <Phone className="w-4 h-4" />
-              <span>(336) 579-2455</span>
-            </a>
-
-            <a href="tel:336-579-2455" className="sm:hidden px-3 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
-              <Phone className="w-5 h-5" />
-            </a>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }} className="hidden sm:inline">Gate City Primary Care</span>
+          </Link>
+          
+          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Home</Link>
+            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>About</Link>
+            <Link href="/services" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px' }}>Services</Link>
+            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Contact</Link>
           </div>
+
+          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+            <Phone style={{ width: '16px', height: '16px' }} />
+            <span>(336) 579-2455</span>
+          </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section className="py-12 md:py-16 bg-gradient-to-br from-blue-50 to-white border-b border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Our Services</h1>
-          <p className="text-xl text-muted-foreground">Comprehensive healthcare solutions for your entire family.</p>
+      <section style={{ padding: '64px 16px', backgroundColor: '#f0f4f9', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }} className="md:text-5xl">Our Services</h1>
+          <p style={{ fontSize: '18px', color: '#4a5568', maxWidth: '48rem' }}>Comprehensive primary care services designed to meet your healthcare needs.</p>
         </div>
       </section>
 
-      {/* Main Services */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="space-y-16">
+      {/* Services Grid */}
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '32px' }}>
             {[
               {
                 title: 'Primary Care',
-                description: 'Your first step to better health. Our primary care services provide comprehensive medical evaluation and treatment for patients of all ages.',
-                services: [
-                  'Annual physical exams and wellness checks',
-                  'Management of chronic conditions (diabetes, hypertension, asthma)',
-                  'Preventive health screenings',
-                  'Vaccinations and immunizations',
-                  'Minor injury and illness treatment',
-                  'Prescription management and refills',
-                ],
-              },
-              {
-                title: 'Preventive Care & Wellness',
-                description: 'Prevention is the best medicine. We focus on keeping you healthy through regular screenings, health education, and lifestyle counseling.',
-                services: [
-                  'Annual health screenings',
-                  'Cholesterol and blood pressure monitoring',
-                  'Cancer screenings and referrals',
-                  'Lifestyle and nutrition counseling',
-                  'Smoking cessation programs',
-                  'Weight management support',
-                ],
+                description: 'Comprehensive healthcare services for ongoing medical needs.',
+                items: ['Annual physical exams', 'Chronic disease management', 'Preventive care', 'Health monitoring']
               },
               {
                 title: 'Acute Care',
-                description: 'When illness or injury strikes, we&apos;re here to help. We provide prompt evaluation and treatment for acute medical conditions.',
-                services: [
-                  'Cold and flu treatment',
-                  'Respiratory infections',
-                  'Gastrointestinal issues',
-                  'Urinary tract infections',
-                  'Minor wounds and injuries',
-                  'Antibiotic therapy when appropriate',
-                ],
+                description: 'Treatment for sudden illnesses and injuries.',
+                items: ['Illness diagnosis and treatment', 'Minor injury care', 'Diagnostic testing', 'Urgent appointments']
+              },
+              {
+                title: 'Preventive Care',
+                description: 'Services designed to keep you healthy.',
+                items: ['Wellness exams', 'Immunizations', 'Health screenings', 'Lifestyle counseling']
               },
               {
                 title: 'Chronic Disease Management',
-                description: 'We help you manage ongoing health conditions with compassionate, evidence-based care tailored to your needs.',
-                services: [
-                  'Diabetes management and education',
-                  'Hypertension control',
-                  'Heart disease prevention and management',
-                  'Asthma and COPD management',
-                  'Thyroid disorder management',
-                  'Medication optimization',
-                ],
+                description: 'Ongoing care for long-term health conditions.',
+                items: ['Diabetes management', 'Hypertension control', 'Heart disease care', 'Other conditions']
               },
               {
-                title: 'Diagnostic Services',
-                description: 'Advanced diagnostic capabilities to accurately identify and treat your health concerns.',
-                services: [
-                  'In-office laboratory testing',
-                  'EKG (electrocardiogram)',
-                  'Rapid flu and strep testing',
-                  'Urinalysis',
-                  'Blood work and bloodwork analysis',
-                  'Referrals to specialists when needed',
-                ],
+                title: 'Patient Education',
+                description: 'We believe informed patients make better health decisions.',
+                items: ['Disease education', 'Medication guidance', 'Lifestyle support', 'Health resources']
               },
               {
-                title: 'Patient Education & Support',
-                description: 'Knowledge is power. We provide comprehensive health education to help you make informed decisions about your care.',
-                services: [
-                  'Disease-specific education',
-                  'Medication education',
-                  'Lifestyle modification guidance',
-                  'Preventive health information',
-                  'Insurance and billing support',
-                  'Referral coordination',
-                ],
-              },
+                title: 'Specialty Referrals',
+                description: 'Expert referrals when specialized care is needed.',
+                items: ['Cardiology', 'Dermatology', 'Orthopedics', 'Other specialists']
+              }
             ].map((service, idx) => (
-              <div key={idx} className="border-b border-border pb-16 last:border-b-0 last:pb-0">
-                <h2 className="text-3xl font-bold text-foreground mb-4">{service.title}</h2>
-                <p className="text-lg text-muted-foreground mb-8">{service.description}</p>
-                <div className="grid md:grid-cols-2 gap-8">
-                  {service.services.map((item, itemIdx) => (
-                    <div key={itemIdx} className="flex items-start gap-4">
-                      <CheckCircle className="w-6 h-6 text-primary flex-shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </div>
+              <div key={idx} style={{ backgroundColor: '#f8fafc', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
+                <h3 style={{ fontSize: '22px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{service.title}</h3>
+                <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>{service.description}</p>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                  {service.items.map((item, i) => (
+                    <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '12px', color: '#4a5568' }}>
+                      <div style={{ width: '6px', height: '6px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '8px', flexShrink: 0 }}></div>
+                      <span>{item}</span>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Why Choose Us */}
-      <section className="py-16 md:py-20 bg-secondary border-y border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">Why Choose Gate City Primary Care?</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            {[
-              {
-                title: 'Experienced Physician',
-                description: 'Dr. Bakare brings 15+ years of clinical experience and board certification in internal medicine.',
-              },
-              {
-                title: 'Comprehensive Care',
-                description: 'From prevention to acute care, we handle the full spectrum of primary healthcare needs.',
-              },
-              {
-                title: 'Extended Appointment Times',
-                description: 'We take time with each patient to ensure thorough evaluation and personalized treatment.',
-              },
-              {
-                title: 'Insurance Accepted',
-                description: 'In-network with most major insurance providers for your convenience.',
-              },
-              {
-                title: 'Convenient Location',
-                description: 'Located in Greensboro, NC for easy access from the greater Triad area.',
-              },
-              {
-                title: 'Patient-Centered Approach',
-                description: 'Your health and wellbeing are our top priorities in every interaction.',
-              },
-            ].map((benefit, idx) => (
-              <div key={idx} className="bg-white rounded-lg p-8 border border-border">
-                <h3 className="text-xl font-bold text-foreground mb-3">{benefit.title}</h3>
-                <p className="text-muted-foreground">{benefit.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Insurance */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">Insurance Accepted</h2>
-          <p className="text-center text-muted-foreground mb-8 max-w-2xl mx-auto">
-            We accept most major insurance plans. If you have questions about your coverage, please contact our office.
-          </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-            {[
-              'Blue Cross Blue Shield',
-              'United Healthcare',
-              'Aetna',
-              'Cigna',
-              'Medicare',
-              'Medicaid',
-            ].map((insurance) => (
-              <div key={insurance} className="bg-secondary rounded-lg p-6 text-center border border-border">
-                <p className="font-semibold text-foreground">{insurance}</p>
-              </div>
-            ))}
-          </div>
-          <p className="text-center text-muted-foreground mt-8 text-sm">
-            If your insurance provider is not listed, please contact our office at (336) 579-2455 to confirm coverage.
-          </p>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-accent">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Ready to Get Started?
-          </h2>
-          <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
-            Schedule your appointment today and experience the quality care that Gate City Primary Care Center is known for.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="tel:336-579-2455"
-              className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-primary rounded-lg hover:bg-gray-100 transition-colors font-semibold"
-            >
-              <Phone className="w-5 h-5" />
+      <section style={{ padding: '64px 16px', backgroundImage: 'linear-gradient(to right, #0052a3, #0284c7)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
+          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }}>Ready to Experience Quality Care?</h2>
+          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.</p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
+            <a href="tel:336-579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
+              <Phone style={{ width: '20px', height: '20px' }} />
               (336) 579-2455
             </a>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-3 border-2 border-white text-white rounded-lg hover:bg-white hover:text-primary transition-colors font-semibold"
-            >
-              Contact Us
+            <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', border: '2px solid #ffffff', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
+              Contact Form
             </Link>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-foreground text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
-            <div>
-              <h4 className="font-bold mb-4 flex items-center gap-2">
-                <Heart className="w-5 h-5 text-primary" />
-                Gate City Primary Care
-              </h4>
-              <p className="text-gray-300 text-sm">Quality healthcare for the Triad community.</p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Quick Links</h4>
-              <nav className="space-y-2">
-                <Link href="/" className="block text-gray-300 hover:text-white transition-colors">
-                  Home
-                </Link>
-                <Link href="/about" className="block text-gray-300 hover:text-white transition-colors">
-                  About
-                </Link>
-                <Link href="/services" className="block text-gray-300 hover:text-white transition-colors">
-                  Services
-                </Link>
-                <Link href="/contact" className="block text-gray-300 hover:text-white transition-colors">
-                  Contact
-                </Link>
-              </nav>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Contact</h4>
-              <a href="tel:336-579-2455" className="block text-gray-300 hover:text-white transition-colors mb-2">
-                (336) 579-2455
-              </a>
-              <p className="text-gray-300 text-sm">Greensboro, NC</p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Hours</h4>
-              <p className="text-gray-300 text-sm mb-2">Mon - Fri: 8:00 AM - 5:00 PM</p>
-              <p className="text-gray-300 text-sm mb-2">Sat: By Appointment</p>
-              <p className="text-gray-300 text-sm">Sun: Closed</p>
-            </div>
-          </div>
-          <div className="border-t border-gray-700 pt-8">
-            <p className="text-gray-300 text-sm text-center">
-              &copy; 2024 Gate City Primary Care Center. All rights reserved.
-            </p>
-          </div>
+      <footer style={{ backgroundColor: '#1a1a1a', color: '#ffffff', padding: '48px 16px' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
+          <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>
+            &copy; 2024 Gate City Primary Care Center. All rights reserved.
+          </p>
         </div>
       </footer>
     </div>

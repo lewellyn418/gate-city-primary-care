@@ -1,152 +1,144 @@
 import Link from 'next/link'
-import Image from 'next/image'
 import { Phone, MapPin, Award, Users, Heart } from 'lucide-react'
 
 export default function Page() {
   return (
-    <div className="min-h-screen bg-background">
+    <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-border shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex items-center justify-center w-8 h-8 bg-primary rounded-lg">
-                <Heart className="w-5 h-5 text-white" />
-              </div>
-              <span className="hidden sm:inline font-bold text-foreground text-lg">Gate City Primary Care</span>
-              <span className="sm:hidden font-bold text-foreground">GCPC</span>
-            </Link>
-            
-            <div className="hidden md:flex gap-8">
-              <Link href="/" className="text-foreground hover:text-primary transition-colors font-medium">
-                Home
-              </Link>
-              <Link href="/about" className="text-foreground hover:text-primary transition-colors font-medium">
-                About
-              </Link>
-              <Link href="/services" className="text-foreground hover:text-primary transition-colors font-medium">
-                Services
-              </Link>
-              <Link href="/contact" className="text-foreground hover:text-primary transition-colors font-medium">
-                Contact
-              </Link>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', boxShadow: '0 1px 3px rgba(0,0,0,0.1)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '64px' }}>
+          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
+              <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-
-            <a href="tel:336-579-2455" className="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium">
-              <Phone className="w-4 h-4" />
-              <span>(336) 579-2455</span>
-            </a>
-
-            <a href="tel:336-579-2455" className="sm:hidden px-3 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
-              <Phone className="w-5 h-5" />
-            </a>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px', display: 'none' }} className="sm:inline">Gate City Primary Care</span>
+          </Link>
+          
+          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Home
+            </Link>
+            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              About
+            </Link>
+            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Services
+            </Link>
+            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+              Contact
+            </Link>
           </div>
+
+          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+            <Phone style={{ width: '16px', height: '16px' }} />
+            <span>(336) 579-2455</span>
+          </a>
+
+          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', padding: '8px 12px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none' }} className="sm:hidden">
+            <Phone style={{ width: '20px', height: '20px' }} />
+          </a>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 to-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mb-6">
-                Quality Primary Care You Can Trust
-              </h1>
-              <p className="text-lg text-muted-foreground mb-8">
-                Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 15 years of medical experience and genuine care.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <a href="tel:336-579-2455" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-semibold">
-                  <Phone className="w-5 h-5" />
-                  Call for Appointment
-                </a>
-                <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors font-semibold">
-                  Contact Us
-                </Link>
-              </div>
+      <section style={{ position: 'relative', overflow: 'hidden', backgroundColor: '#f0f4f9', padding: '80px 16px', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '48px', alignItems: 'center' }} className="md:grid-cols-2">
+          <div>
+            <h1 style={{ fontSize: '48px', fontWeight: 'bold', color: '#1a1a1a', lineHeight: 1.2, marginBottom: '24px' }} className="md:text-5xl">
+              Quality Primary Care You Can Trust
+            </h1>
+            <p style={{ fontSize: '18px', color: '#4a5568', marginBottom: '32px', lineHeight: 1.6 }}>
+              Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 15 years of medical experience and genuine care.
+            </p>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }} className="sm:flex-row">
+              <a href="tel:336-579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px' }}>
+                <Phone style={{ width: '20px', height: '20px' }} />
+                Call for Appointment
+              </a>
+              <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', border: '2px solid #0052a3', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
+                Contact Us
+              </Link>
             </div>
-            <div className="relative h-96 md:h-full min-h-96 bg-gradient-to-br from-blue-100 to-transparent rounded-2xl flex items-center justify-center">
-              <div className="text-center text-muted-foreground">
-                <Heart className="w-24 h-24 mx-auto opacity-20 mb-4" />
-                <p>Medical Professional</p>
-              </div>
+          </div>
+          <div style={{ position: 'relative', height: '384px', backgroundColor: 'rgba(226, 232, 240, 0.5)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundImage: 'linear-gradient(to bottom right, rgba(200, 220, 240, 0.3), transparent)' }}>
+            <div style={{ textAlign: 'center', color: '#94a3b8' }}>
+              <Heart style={{ width: '96px', height: '96px', margin: '0 auto 16px', opacity: 0.2 }} />
+              <p>Medical Professional</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 md:py-16 bg-white border-b border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="flex justify-center mb-4">
-                <Award className="w-12 h-12 text-primary" />
-              </div>
-              <h3 className="text-3xl font-bold text-foreground mb-2">15+</h3>
-              <p className="text-muted-foreground">Years of Experience</p>
+      <section style={{ padding: '48px 16px', backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px' }}>
+          <div style={{ textAlign: 'center' }}>
+            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
+              <Award style={{ width: '48px', height: '48px', color: '#0052a3' }} />
             </div>
-            <div className="text-center">
-              <div className="flex justify-center mb-4">
-                <Users className="w-12 h-12 text-primary" />
-              </div>
-              <h3 className="text-3xl font-bold text-foreground mb-2">5000+</h3>
-              <p className="text-muted-foreground">Patients Served</p>
+            <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>15+</h3>
+            <p style={{ color: '#4a5568' }}>Years of Experience</p>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
+              <Users style={{ width: '48px', height: '48px', color: '#0052a3' }} />
             </div>
-            <div className="text-center">
-              <div className="flex justify-center mb-4">
-                <Heart className="w-12 h-12 text-primary" />
-              </div>
-              <h3 className="text-3xl font-bold text-foreground mb-2">100%</h3>
-              <p className="text-muted-foreground">Patient Satisfaction</p>
+            <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>5000+</h3>
+            <p style={{ color: '#4a5568' }}>Patients Served</p>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
+              <Heart style={{ width: '48px', height: '48px', color: '#0052a3' }} />
             </div>
+            <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>100%</h3>
+            <p style={{ color: '#4a5568' }}>Patient Satisfaction</p>
           </div>
         </div>
       </section>
 
       {/* About Section */}
-      <section className="py-16 md:py-20 bg-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">About Our Practice</h2>
-          <div className="grid md:grid-cols-2 gap-12">
+      <section style={{ padding: '64px 16px', backgroundColor: '#f8fafc' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }} className="md:text-4xl">About Our Practice</h2>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '48px' }} className="md:grid-cols-2">
             <div>
-              <h3 className="text-2xl font-bold text-foreground mb-4">Our Mission</h3>
-              <p className="text-muted-foreground mb-6 leading-relaxed">
+              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Our Mission</h3>
+              <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>
                 We are committed to providing comprehensive, compassionate, and quality healthcare to our patients. Our goal is to build long-term relationships with our patients and help them achieve optimal health and wellness through evidence-based medicine and personalized care.
               </p>
-              <h3 className="text-2xl font-bold text-foreground mb-4 mt-8">Why Choose Us?</h3>
-              <ul className="space-y-3">
+              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px', marginTop: '32px' }}>Why Choose Us?</h3>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                 {['Board-certified physician', 'Comprehensive care', 'Personalized treatment plans', 'In-network with most insurers', 'Extended appointment times'].map((item) => (
-                  <li key={item} className="flex items-center gap-3">
-                    <div className="w-2 h-2 bg-primary rounded-full"></div>
-                    <span className="text-muted-foreground">{item}</span>
+                  <li key={item} style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '12px' }}>
+                    <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
+                    <span style={{ color: '#4a5568' }}>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="space-y-6">
-              <h3 className="text-2xl font-bold text-foreground">Practice Hours</h3>
-              <div className="bg-white rounded-lg p-6 border border-border">
-                <div className="space-y-4">
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a' }}>Practice Hours</h3>
+              <div style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '24px', border: '1px solid #e2e8f0' }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
                   {[
                     { day: 'Monday - Friday', time: '8:00 AM - 5:00 PM' },
                     { day: 'Saturday', time: 'By Appointment' },
                     { day: 'Sunday', time: 'Closed' },
                   ].map((schedule) => (
-                    <div key={schedule.day} className="flex justify-between items-center pb-4 border-b border-border last:border-b-0">
-                      <span className="font-semibold text-foreground">{schedule.day}</span>
-                      <span className="text-muted-foreground">{schedule.time}</span>
+                    <div key={schedule.day} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '16px', borderBottom: '1px solid #e2e8f0' }}>
+                      <span style={{ fontWeight: 600, color: '#1a1a1a' }}>{schedule.day}</span>
+                      <span style={{ color: '#4a5568' }}>{schedule.time}</span>
                     </div>
                   ))}
                 </div>
               </div>
-              <div className="bg-primary rounded-lg p-6 text-white">
-                <h4 className="font-bold mb-3 flex items-center gap-2">
-                  <MapPin className="w-5 h-5" />
+              <div style={{ backgroundColor: '#0052a3', borderRadius: '8px', padding: '24px', color: '#ffffff' }}>
+                <h4 style={{ fontWeight: 'bold', marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <MapPin style={{ width: '20px', height: '20px' }} />
                   Location
                 </h4>
-                <p className="mb-4">Greensboro, NC</p>
-                <Link href="/contact" className="inline-block text-white underline hover:no-underline">
+                <p style={{ marginBottom: '16px' }}>Greensboro, NC</p>
+                <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'underline' }}>
                   View on Map →
                 </Link>
               </div>
@@ -156,10 +148,10 @@ export default function Page() {
       </section>
 
       {/* Services Preview */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">Our Services</h2>
-          <div className="grid md:grid-cols-3 gap-8">
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }} className="md:text-4xl">Our Services</h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px' }}>
             {[
               {
                 title: 'Primary Care',
@@ -176,18 +168,18 @@ export default function Page() {
             ].map((service, idx) => (
               <div
                 key={idx}
-                className="bg-secondary rounded-lg p-8 hover:shadow-lg transition-shadow border border-border"
+                style={{ backgroundColor: '#f8fafc', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}
               >
-                <h3 className="text-xl font-bold text-foreground mb-3">{service.title}</h3>
-                <p className="text-muted-foreground mb-6">{service.description}</p>
-                <Link href="/services" className="text-primary font-semibold hover:text-primary/80 transition-colors">
+                <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{service.title}</h3>
+                <p style={{ color: '#4a5568', marginBottom: '24px' }}>{service.description}</p>
+                <Link href="/services" style={{ color: '#0052a3', fontWeight: 600, textDecoration: 'none', cursor: 'pointer' }}>
                   Learn More →
                 </Link>
               </div>
             ))}
           </div>
-          <div className="text-center mt-12">
-            <Link href="/services" className="inline-block px-8 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-semibold">
+          <div style={{ textAlign: 'center', marginTop: '48px' }}>
+            <Link href="/services" style={{ display: 'inline-block', padding: '12px 32px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
               View All Services
             </Link>
           </div>
@@ -195,13 +187,13 @@ export default function Page() {
       </section>
 
       {/* Insurance */}
-      <section className="py-16 md:py-20 bg-secondary border-y border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">Insurance Accepted</h2>
-          <p className="text-center text-muted-foreground mb-8 max-w-2xl mx-auto">
+      <section style={{ padding: '64px 16px', backgroundColor: '#f8fafc', borderTop: '1px solid #e2e8f0', borderBottom: '1px solid #e2e8f0' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }} className="md:text-4xl">Insurance Accepted</h2>
+          <p style={{ textAlign: 'center', color: '#4a5568', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
             We are in-network with most major insurance providers. If you do not see your insurance listed below, please don&apos;t hesitate to contact our office.
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '24px' }}>
             {[
               'Blue Cross Blue Shield',
               'United Healthcare',
@@ -210,8 +202,8 @@ export default function Page() {
               'Medicare',
               'Medicaid',
             ].map((insurance) => (
-              <div key={insurance} className="bg-white rounded-lg p-6 text-center border border-border hover:border-primary transition-colors">
-                <p className="font-semibold text-foreground">{insurance}</p>
+              <div key={insurance} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '24px', textAlign: 'center', border: '1px solid #e2e8f0' }}>
+                <p style={{ fontWeight: 600, color: '#1a1a1a' }}>{insurance}</p>
               </div>
             ))}
           </div>
@@ -219,25 +211,25 @@ export default function Page() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 md:py-20 bg-gradient-to-r from-primary to-accent">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+      <section style={{ padding: '64px 16px', backgroundImage: 'linear-gradient(to right, #0052a3, #0284c7)', textAlign: 'center' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-4xl">
             Ready to Schedule Your Appointment?
           </h2>
-          <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
+          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
             Contact us today to book your visit. We look forward to providing you with exceptional healthcare.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
             <a
               href="tel:336-579-2455"
-              className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-primary rounded-lg hover:bg-gray-100 transition-colors font-semibold"
+              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}
             >
-              <Phone className="w-5 h-5" />
+              <Phone style={{ width: '20px', height: '20px' }} />
               (336) 579-2455
             </a>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-3 border-2 border-white text-white rounded-lg hover:bg-white hover:text-primary transition-colors font-semibold"
+              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', border: '2px solid #ffffff', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}
             >
               Contact Form
             </Link>
@@ -246,49 +238,49 @@ export default function Page() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-foreground text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
+      <footer style={{ backgroundColor: '#1a1a1a', color: '#ffffff', padding: '48px 16px' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px', marginBottom: '32px' }}>
             <div>
-              <h4 className="font-bold mb-4 flex items-center gap-2">
-                <Heart className="w-5 h-5 text-primary" />
+              <h4 style={{ fontWeight: 'bold', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <Heart style={{ width: '20px', height: '20px', color: '#0052a3' }} />
                 Gate City Primary Care
               </h4>
-              <p className="text-gray-300 text-sm">Quality healthcare for the Triad community.</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Quality healthcare for the Triad community.</p>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Quick Links</h4>
-              <nav className="space-y-2">
-                <Link href="/" className="block text-gray-300 hover:text-white transition-colors">
+              <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Quick Links</h4>
+              <nav style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <Link href="/" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
                   Home
                 </Link>
-                <Link href="/about" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/about" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
                   About
                 </Link>
-                <Link href="/services" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/services" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
                   Services
                 </Link>
-                <Link href="/contact" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/contact" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
                   Contact
                 </Link>
               </nav>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Contact</h4>
-              <a href="tel:336-579-2455" className="block text-gray-300 hover:text-white transition-colors mb-2">
+              <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Contact</h4>
+              <a href="tel:336-579-2455" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', marginBottom: '8px', cursor: 'pointer' }}>
                 (336) 579-2455
               </a>
-              <p className="text-gray-300 text-sm">Greensboro, NC</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Greensboro, NC</p>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Hours</h4>
-              <p className="text-gray-300 text-sm mb-2">Mon - Fri: 8:00 AM - 5:00 PM</p>
-              <p className="text-gray-300 text-sm mb-2">Sat: By Appointment</p>
-              <p className="text-gray-300 text-sm">Sun: Closed</p>
+              <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Hours</h4>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Mon - Fri: 8:00 AM - 5:00 PM</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Sat: By Appointment</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Sun: Closed</p>
             </div>
           </div>
-          <div className="border-t border-gray-700 pt-8">
-            <p className="text-gray-300 text-sm text-center">
+          <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '32px' }}>
+            <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', textAlign: 'center' }}>
               &copy; 2024 Gate City Primary Care Center. All rights reserved.
             </p>
           </div>

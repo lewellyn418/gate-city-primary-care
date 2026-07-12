@@ -21,318 +21,200 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    // In a real application, you would send this data to a backend
-    console.log('Form submitted:', formData)
     setSubmitted(true)
-    setTimeout(() => {
-      setSubmitted(false)
-      setFormData({ name: '', email: '', phone: '', subject: '', message: '' })
-    }, 3000)
+    setTimeout(() => setSubmitted(false), 3000)
+    setFormData({ name: '', email: '', phone: '', subject: '', message: '' })
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-border shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex items-center justify-center w-8 h-8 bg-primary rounded-lg">
-                <Heart className="w-5 h-5 text-white" />
-              </div>
-              <span className="hidden sm:inline font-bold text-foreground text-lg">Gate City Primary Care</span>
-              <span className="sm:hidden font-bold text-foreground">GCPC</span>
-            </Link>
-            
-            <div className="hidden md:flex gap-8">
-              <Link href="/" className="text-foreground hover:text-primary transition-colors font-medium">
-                Home
-              </Link>
-              <Link href="/about" className="text-foreground hover:text-primary transition-colors font-medium">
-                About
-              </Link>
-              <Link href="/services" className="text-foreground hover:text-primary transition-colors font-medium">
-                Services
-              </Link>
-              <Link href="/contact" className="text-foreground text-primary font-medium">
-                Contact
-              </Link>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', boxShadow: '0 1px 3px rgba(0,0,0,0.1)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '64px' }}>
+          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
+              <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-
-            <a href="tel:336-579-2455" className="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium">
-              <Phone className="w-4 h-4" />
-              <span>(336) 579-2455</span>
-            </a>
-
-            <a href="tel:336-579-2455" className="sm:hidden px-3 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
-              <Phone className="w-5 h-5" />
-            </a>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }} className="hidden sm:inline">Gate City Primary Care</span>
+          </Link>
+          
+          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Home</Link>
+            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>About</Link>
+            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Services</Link>
+            <Link href="/contact" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px' }}>Contact</Link>
           </div>
+
+          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+            <Phone style={{ width: '16px', height: '16px' }} />
+            <span>(336) 579-2455</span>
+          </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section className="py-12 md:py-16 bg-gradient-to-br from-blue-50 to-white border-b border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Contact Us</h1>
-          <p className="text-xl text-muted-foreground">We&apos;re here to help. Get in touch with us today.</p>
+      <section style={{ padding: '64px 16px', backgroundColor: '#f0f4f9', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }} className="md:text-5xl">Contact Us</h1>
+          <p style={{ fontSize: '18px', color: '#4a5568', maxWidth: '48rem' }}>We&apos;re here to answer your questions and schedule your appointment.</p>
         </div>
       </section>
 
-      {/* Contact Info Cards */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
-            {[
-              {
-                icon: Phone,
-                title: 'Call Us',
-                details: '(336) 579-2455',
-                subtext: 'Mon-Fri: 8:00 AM - 5:00 PM',
-              },
-              {
-                icon: MapPin,
-                title: 'Visit Us',
-                details: 'Greensboro, NC',
-                subtext: 'Easily accessible from the Triad',
-              },
-              {
-                icon: Clock,
-                title: 'Hours',
-                details: 'Monday - Friday',
-                subtext: '8:00 AM - 5:00 PM',
-              },
-            ].map((contact, idx) => {
-              const Icon = contact.icon
-              return (
-                <div key={idx} className="bg-secondary rounded-lg p-8 border border-border text-center hover:shadow-lg transition-shadow">
-                  <div className="flex justify-center mb-4">
-                    <div className="flex items-center justify-center w-12 h-12 bg-primary rounded-lg">
-                      <Icon className="w-6 h-6 text-white" />
-                    </div>
+      {/* Contact Content */}
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '64px' }} className="md:grid-cols-2">
+            {/* Contact Info */}
+            <div>
+              <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '32px' }}>Get In Touch</h2>
+              
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+                {/* Phone */}
+                <div style={{ display: 'flex', gap: '16px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
+                    <Phone style={{ width: '24px', height: '24px', color: '#0052a3' }} />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">{contact.title}</h3>
-                  <p className="text-lg font-semibold text-primary mb-2">{contact.details}</p>
-                  <p className="text-muted-foreground text-sm">{contact.subtext}</p>
+                  <div>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Phone</h3>
+                    <a href="tel:336-579-2455" style={{ color: '#0052a3', textDecoration: 'none', fontSize: '16px' }}>(336) 579-2455</a>
+                  </div>
                 </div>
-              )
-            })}
-          </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
+                {/* Email */}
+                <div style={{ display: 'flex', gap: '16px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
+                    <Mail style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Email</h3>
+                    <p style={{ color: '#4a5568', fontSize: '16px' }}>info@gatecityprimarycare.com</p>
+                  </div>
+                </div>
+
+                {/* Location */}
+                <div style={{ display: 'flex', gap: '16px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
+                    <MapPin style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Location</h3>
+                    <p style={{ color: '#4a5568', fontSize: '16px' }}>Greensboro, NC</p>
+                  </div>
+                </div>
+
+                {/* Hours */}
+                <div style={{ display: 'flex', gap: '16px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
+                    <Clock style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Hours</h3>
+                    <p style={{ color: '#4a5568', fontSize: '14px', marginBottom: '4px' }}>Mon - Fri: 8:00 AM - 5:00 PM</p>
+                    <p style={{ color: '#4a5568', fontSize: '14px', marginBottom: '4px' }}>Sat: By Appointment</p>
+                    <p style={{ color: '#4a5568', fontSize: '14px' }}>Sun: Closed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {/* Contact Form */}
             <div>
-              <h2 className="text-3xl font-bold text-foreground mb-8">Send us a Message</h2>
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '32px' }}>Send us a Message</h2>
+              
+              {submitted && (
+                <div style={{ padding: '16px', backgroundColor: '#d1fae5', border: '1px solid #6ee7b7', borderRadius: '8px', marginBottom: '24px', color: '#065f46' }}>
+                  Thank you! We&apos;ll get back to you soon.
+                </div>
+              )}
+
+              <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <div>
-                  <label htmlFor="name" className="block text-sm font-semibold text-foreground mb-2">
-                    Full Name *
-                  </label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#1a1a1a', marginBottom: '8px' }}>Name</label>
                   <input
                     type="text"
-                    id="name"
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white"
-                    placeholder="John Doe"
+                    style={{ width: '100%', padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px', fontSize: '16px', boxSizing: 'border-box', color: '#1a1a1a' }}
+                    placeholder="Your name"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-semibold text-foreground mb-2">
-                    Email Address *
-                  </label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#1a1a1a', marginBottom: '8px' }}>Email</label>
                   <input
                     type="email"
-                    id="email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white"
-                    placeholder="john@example.com"
+                    style={{ width: '100%', padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px', fontSize: '16px', boxSizing: 'border-box', color: '#1a1a1a' }}
+                    placeholder="your.email@example.com"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-semibold text-foreground mb-2">
-                    Phone Number
-                  </label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#1a1a1a', marginBottom: '8px' }}>Phone</label>
                   <input
                     type="tel"
-                    id="phone"
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white"
-                    placeholder="(336) 555-0000"
+                    style={{ width: '100%', padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px', fontSize: '16px', boxSizing: 'border-box', color: '#1a1a1a' }}
+                    placeholder="(336) 000-0000"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="subject" className="block text-sm font-semibold text-foreground mb-2">
-                    Subject *
-                  </label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#1a1a1a', marginBottom: '8px' }}>Subject</label>
                   <select
-                    id="subject"
                     name="subject"
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white"
+                    style={{ width: '100%', padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px', fontSize: '16px', boxSizing: 'border-box', color: '#1a1a1a' }}
                   >
                     <option value="">Select a subject</option>
                     <option value="appointment">Schedule an Appointment</option>
                     <option value="question">General Question</option>
                     <option value="insurance">Insurance Question</option>
-                    <option value="feedback">Feedback</option>
+                    <option value="medical">Medical Question</option>
                     <option value="other">Other</option>
                   </select>
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="block text-sm font-semibold text-foreground mb-2">
-                    Message *
-                  </label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 600, color: '#1a1a1a', marginBottom: '8px' }}>Message</label>
                   <textarea
-                    id="message"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
                     required
                     rows={5}
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white resize-none"
-                    placeholder="Tell us how we can help..."
-                  ></textarea>
+                    style={{ width: '100%', padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px', fontSize: '16px', boxSizing: 'border-box', color: '#1a1a1a', fontFamily: 'inherit' }}
+                    placeholder="Your message here..."
+                  />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-semibold"
+                  style={{ padding: '12px 32px', backgroundColor: '#0052a3', color: '#ffffff', border: 'none', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}
                 >
                   Send Message
                 </button>
-
-                {submitted && (
-                  <div className="p-4 bg-green-50 border border-green-200 rounded-lg">
-                    <p className="text-green-800 font-semibold">Thank you for your message! We&apos;ll be in touch soon.</p>
-                  </div>
-                )}
               </form>
-            </div>
-
-            {/* Contact Details */}
-            <div className="space-y-8">
-              <div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">Get in Touch</h3>
-                <p className="text-muted-foreground mb-6">
-                  Have questions or need to schedule an appointment? We&apos;d love to hear from you. Contact us using any of the methods below, and we&apos;ll get back to you as soon as possible.
-                </p>
-              </div>
-
-              <div className="bg-secondary rounded-lg p-8 border border-border space-y-6">
-                <div>
-                  <h4 className="font-bold text-foreground mb-2 flex items-center gap-2">
-                    <Phone className="w-5 h-5 text-primary" />
-                    Phone
-                  </h4>
-                  <a href="tel:336-579-2455" className="text-primary hover:text-primary/80 font-semibold">
-                    (336) 579-2455
-                  </a>
-                  <p className="text-muted-foreground text-sm mt-2">Available during office hours</p>
-                </div>
-
-                <div className="border-t border-border pt-6">
-                  <h4 className="font-bold text-foreground mb-2 flex items-center gap-2">
-                    <Clock className="w-5 h-5 text-primary" />
-                    Office Hours
-                  </h4>
-                  <div className="space-y-2 text-muted-foreground text-sm">
-                    <p><strong>Monday - Friday:</strong> 8:00 AM - 5:00 PM</p>
-                    <p><strong>Saturday:</strong> By Appointment</p>
-                    <p><strong>Sunday:</strong> Closed</p>
-                  </div>
-                </div>
-
-                <div className="border-t border-border pt-6">
-                  <h4 className="font-bold text-foreground mb-2 flex items-center gap-2">
-                    <MapPin className="w-5 h-5 text-primary" />
-                    Location
-                  </h4>
-                  <p className="text-muted-foreground text-sm">
-                    Greensboro, NC<br />
-                    Serving the Greater Triad Community
-                  </p>
-                </div>
-              </div>
-
-              <div className="bg-primary rounded-lg p-8 text-white">
-                <h4 className="font-bold mb-3">Scheduling Appointments</h4>
-                <p className="mb-4 text-blue-100">
-                  Call us to schedule your appointment. We strive to accommodate your schedule and get you in as quickly as possible.
-                </p>
-                <a
-                  href="tel:336-579-2455"
-                  className="inline-flex items-center gap-2 px-6 py-2 bg-white text-primary rounded-lg hover:bg-gray-100 transition-colors font-semibold"
-                >
-                  <Phone className="w-4 h-4" />
-                  Call Now
-                </a>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-foreground text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
-            <div>
-              <h4 className="font-bold mb-4 flex items-center gap-2">
-                <Heart className="w-5 h-5 text-primary" />
-                Gate City Primary Care
-              </h4>
-              <p className="text-gray-300 text-sm">Quality healthcare for the Triad community.</p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Quick Links</h4>
-              <nav className="space-y-2">
-                <Link href="/" className="block text-gray-300 hover:text-white transition-colors">
-                  Home
-                </Link>
-                <Link href="/about" className="block text-gray-300 hover:text-white transition-colors">
-                  About
-                </Link>
-                <Link href="/services" className="block text-gray-300 hover:text-white transition-colors">
-                  Services
-                </Link>
-                <Link href="/contact" className="block text-gray-300 hover:text-white transition-colors">
-                  Contact
-                </Link>
-              </nav>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Contact</h4>
-              <a href="tel:336-579-2455" className="block text-gray-300 hover:text-white transition-colors mb-2">
-                (336) 579-2455
-              </a>
-              <p className="text-gray-300 text-sm">Greensboro, NC</p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Hours</h4>
-              <p className="text-gray-300 text-sm mb-2">Mon - Fri: 8:00 AM - 5:00 PM</p>
-              <p className="text-gray-300 text-sm mb-2">Sat: By Appointment</p>
-              <p className="text-gray-300 text-sm">Sun: Closed</p>
-            </div>
-          </div>
-          <div className="border-t border-gray-700 pt-8">
-            <p className="text-gray-300 text-sm text-center">
-              &copy; 2024 Gate City Primary Care Center. All rights reserved.
-            </p>
-          </div>
+      <footer style={{ backgroundColor: '#1a1a1a', color: '#ffffff', padding: '48px 16px' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
+          <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>
+            &copy; 2024 Gate City Primary Care Center. All rights reserved.
+          </p>
         </div>
       </footer>
     </div>

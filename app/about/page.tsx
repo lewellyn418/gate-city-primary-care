@@ -3,51 +3,36 @@ import { Award, Heart, Phone } from 'lucide-react'
 
 export default function About() {
   return (
-    <div className="min-h-screen bg-background">
+    <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-border shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex items-center justify-center w-8 h-8 bg-primary rounded-lg">
-                <Heart className="w-5 h-5 text-white" />
-              </div>
-              <span className="hidden sm:inline font-bold text-foreground text-lg">Gate City Primary Care</span>
-              <span className="sm:hidden font-bold text-foreground">GCPC</span>
-            </Link>
-            
-            <div className="hidden md:flex gap-8">
-              <Link href="/" className="text-foreground hover:text-primary transition-colors font-medium">
-                Home
-              </Link>
-              <Link href="/about" className="text-foreground text-primary font-medium">
-                About
-              </Link>
-              <Link href="/services" className="text-foreground hover:text-primary transition-colors font-medium">
-                Services
-              </Link>
-              <Link href="/contact" className="text-foreground hover:text-primary transition-colors font-medium">
-                Contact
-              </Link>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', boxShadow: '0 1px 3px rgba(0,0,0,0.1)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '64px' }}>
+          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
+              <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-
-            <a href="tel:336-579-2455" className="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors font-medium">
-              <Phone className="w-4 h-4" />
-              <span>(336) 579-2455</span>
-            </a>
-
-            <a href="tel:336-579-2455" className="sm:hidden px-3 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
-              <Phone className="w-5 h-5" />
-            </a>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }} className="hidden sm:inline">Gate City Primary Care</span>
+          </Link>
+          
+          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Home</Link>
+            <Link href="/about" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>About</Link>
+            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Services</Link>
+            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Contact</Link>
           </div>
+
+          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+            <Phone style={{ width: '16px', height: '16px' }} />
+            <span>(336) 579-2455</span>
+          </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section className="py-12 md:py-16 bg-gradient-to-br from-blue-50 to-white border-b border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">About Our Practice</h1>
-          <p className="text-xl text-muted-foreground">Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
+      <section style={{ padding: '48px 16px', backgroundColor: '#f0f4f9', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <h1 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }} className="md:text-5xl">About Our Practice</h1>
+          <p style={{ fontSize: '18px', color: '#4a5568' }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
         </div>
       </section>
 
