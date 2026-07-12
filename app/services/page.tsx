@@ -21,10 +21,10 @@ export default function Services() {
             <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Contact</Link>
           </div>
 
-          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
             <Phone style={{ width: '16px', height: '16px' }} />
             <span>(336) 579-2455</span>
-          </a>
+          </div>
         </div>
       </nav>
 
@@ -95,10 +95,10 @@ export default function Services() {
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }}>Ready to Experience Quality Care?</h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.</p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
-            <a href="tel:336-579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
+            <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, cursor: 'default' }}>
               <Phone style={{ width: '20px', height: '20px' }} />
               (336) 579-2455
-            </a>
+            </div>
             <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', border: '2px solid #ffffff', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
               Contact Form
             </Link>

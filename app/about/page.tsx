@@ -21,10 +21,10 @@ export default function About() {
             <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>Contact</Link>
           </div>
 
-          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
             <Phone style={{ width: '16px', height: '16px' }} />
             <span>(336) 579-2455</span>
-          </a>
+          </div>
         </div>
       </nav>
 
@@ -194,13 +194,12 @@ export default function About() {
           <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
             Experience the quality care and compassion that Gate City Primary Care Center is known for.
           </p>
-          <a
-            href="tel:336-579-2455"
-            className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-primary rounded-lg hover:bg-gray-100 transition-colors font-semibold"
-          >
-            <Phone className="w-5 h-5" />
-            (336) 579-2455
-          </a>
+              <div
+                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, cursor: 'default' }}
+              >
+                <Phone className="w-5 h-5" />
+                (336) 579-2455
+              </div>
         </div>
       </section>
 
@@ -234,9 +233,9 @@ export default function About() {
             </div>
             <div>
               <h4 className="font-bold mb-4">Contact</h4>
-              <a href="tel:336-579-2455" className="block text-gray-300 hover:text-white transition-colors mb-2">
+              <span className="block text-gray-300 mb-2">
                 (336) 579-2455
-              </a>
+              </span>
               <p className="text-gray-300 text-sm">Greensboro, NC</p>
             </div>
             <div>

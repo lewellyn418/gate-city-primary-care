@@ -29,14 +29,14 @@ export default function Page() {
             </Link>
           </div>
 
-          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }} className="hidden sm:flex">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
             <Phone style={{ width: '16px', height: '16px' }} />
             <span>(336) 579-2455</span>
-          </a>
+          </div>
 
-          <a href="tel:336-579-2455" style={{ display: 'flex', alignItems: 'center', padding: '8px 12px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none' }} className="sm:hidden">
+          <div style={{ display: 'flex', alignItems: 'center', padding: '8px 12px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', cursor: 'default' }} className="sm:hidden">
             <Phone style={{ width: '20px', height: '20px' }} />
-          </a>
+          </div>
         </div>
       </nav>
 
@@ -51,10 +51,10 @@ export default function Page() {
               Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 15 years of medical experience and genuine care.
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }} className="sm:flex-row">
-              <a href="tel:336-579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px' }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'default' }}>
                 <Phone style={{ width: '20px', height: '20px' }} />
-                Call for Appointment
-              </a>
+                <span>Call for Appointment</span>
+              </div>
               <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', border: '2px solid #0052a3', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
                 Contact Us
               </Link>
@@ -219,13 +219,12 @@ export default function Page() {
             Contact us today to book your visit. We look forward to providing you with exceptional healthcare.
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
-            <a
-              href="tel:336-579-2455"
-              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}
-            >
-              <Phone style={{ width: '20px', height: '20px' }} />
-              (336) 579-2455
-            </a>
+          <div
+            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, cursor: 'default' }}
+          >
+            <Phone style={{ width: '20px', height: '20px' }} />
+            (336) 579-2455
+          </div>
             <Link
               href="/contact"
               style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', border: '2px solid #ffffff', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}
@@ -266,9 +265,9 @@ export default function Page() {
             </div>
             <div>
               <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Contact</h4>
-              <a href="tel:336-579-2455" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', marginBottom: '8px', cursor: 'pointer' }}>
+              <span style={{ display: 'block', color: 'rgba(255,255,255,0.7)', marginBottom: '8px' }}>
                 (336) 579-2455
-              </a>
+              </span>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Greensboro, NC</p>
             </div>
             <div>
