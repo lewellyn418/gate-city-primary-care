@@ -120,9 +120,14 @@ export default function Contact() {
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
                     <MapPin style={{ width: '24px', height: '24px', color: '#0052a3' }} />
                   </div>
-                  <div>
-                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Location</h3>
-                    <p style={{ color: '#4a5568', fontSize: '16px' }}>Greensboro, NC</p>
+                  <div style={{ width: '100%' }}>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Location</h3>
+                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '16px' }}>Greensboro, NC</p>
+                    <img
+                      src="/location-map.jpg"
+                      alt="Gate City Primary Care Center Location Map"
+                      style={{ width: '100%', maxWidth: '500px', borderRadius: '8px', border: '2px solid #e2e8f0' }}
+                    />
                   </div>
                 </div>
 
