@@ -59,7 +59,7 @@ export default function Contact() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
               <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }}>Gate City Primary Care</span>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }}>Gate City Primary Care Center</span>
           </Link>
           
           <div style={{ gap: '32px' }} className="hidden md:flex">
@@ -150,7 +150,7 @@ export default function Contact() {
                     <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '16px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
                     <img
                       src="/location-map.jpg"
-                      alt="Gate City Primary Care Center Location Map"
+                      alt="Gate City Primary Care Center Center Location Map"
                       style={{ width: '100%', maxWidth: '500px', borderRadius: '8px', border: '2px solid #e2e8f0' }}
                     />
                   </div>
@@ -277,7 +277,7 @@ export default function Contact() {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
                 <Heart style={{ width: '24px', height: '24px', color: '#ff0000' }} />
-                <h3 style={{ fontSize: '18px', fontWeight: 'bold', margin: 0 }}>Gate City Primary Care</h3>
+                <h3 style={{ fontSize: '18px', fontWeight: 'bold', margin: 0 }}>Gate City Primary Care Center</h3>
               </div>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>Quality healthcare for the Triad community.</p>
             </div>
@@ -321,7 +321,7 @@ export default function Contact() {
         {/* Copyright */}
         <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>
-            &copy; 2024 Gate City Primary Care Center. All rights reserved.
+            &copy; 2024 Gate City Primary Care Center Center. All rights reserved.
           </p>
         </div>
       </footer>

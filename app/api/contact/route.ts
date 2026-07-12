@@ -44,10 +44,10 @@ export async function POST(request: Request) {
       to: email,
       subject: 'We received your message',
       html: `
-        <h2>Thank you for contacting Gate City Primary Care Center</h2>
+        <h2>Thank you for contacting Gate City Primary Care Center Center</h2>
         <p>Hi ${name},</p>
         <p>We have received your message and will get back to you as soon as possible.</p>
-        <p>Best regards,<br>Gate City Primary Care Center Team</p>
+        <p>Best regards,<br>Gate City Primary Care Center Center Team</p>
       `,
     }
 
