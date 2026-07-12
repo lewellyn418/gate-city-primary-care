@@ -45,10 +45,6 @@ export default function Contact() {
             <Link href="/contact" style={{ color: '#0052a3', textDecoration: 'none', fontWeight: 600, fontSize: '16px' }}>Contact</Link>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
-            <Phone style={{ width: '16px', height: '16px' }} />
-            <span>(336) 579-2455</span>
-          </div>
         </div>
       </nav>
 
@@ -76,7 +72,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Phone</h3>
-                    <span style={{ color: '#0052a3', fontSize: '16px' }}>(336) 579-2455</span>
+                    <span style={{ color: '#000000', fontSize: '16px' }}>(336) 579-2455</span>
                   </div>
                 </div>
 

@@ -29,14 +29,7 @@ export default function Page() {
             </Link>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
-            <Phone style={{ width: '16px', height: '16px' }} />
-            <span>(336) 579-2455</span>
-          </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', padding: '8px 12px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', cursor: 'default' }} className="sm:hidden">
-            <Phone style={{ width: '20px', height: '20px' }} />
-          </div>
         </div>
       </nav>
 

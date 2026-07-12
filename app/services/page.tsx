@@ -21,10 +21,6 @@ export default function Services() {
             <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px' }}>Contact</Link>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 500, cursor: 'default' }} className="hidden sm:flex">
-            <Phone style={{ width: '16px', height: '16px' }} />
-            <span>(336) 579-2455</span>
-          </div>
         </div>
       </nav>
 
