@@ -135,7 +135,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Email</h3>
-                    <p style={{ color: '#4a5568', fontSize: '16px' }}>info@gatecityprimarycare.com</p>
+                    <p style={{ color: '#4a5568', fontSize: '16px' }}>info@gatecityprimarycarecenter.com</p>
                   </div>
                 </div>
 

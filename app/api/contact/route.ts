@@ -22,7 +22,7 @@ export async function POST(request: Request) {
     // Email to the practice
     const mailOptions = {
       from: process.env.EMAIL_USER,
-      to: 'info@gatecityprimarycare.com',
+      to: 'info@gatecityprimarycarecenter.com',
       subject: `New Contact Form Submission: ${subject}`,
       html: `
         <h2>New Contact Form Submission</h2>
