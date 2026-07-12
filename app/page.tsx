@@ -131,9 +131,9 @@ export default function Page() {
                 </h4>
                 <p style={{ marginBottom: '8px', fontSize: '14px' }}>Wendover Office Center</p>
                 <p style={{ marginBottom: '16px', fontSize: '14px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
-                <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'underline' }}>
+                <a href="https://www.google.com/maps/dir//Gate+City+Primary+Care+Center,+3411+W+Wendover+Ave+D,+Greensboro,+NC+27407/@35.8741537,-79.9528444,3654m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x88531bb009e1c5b1:0x1eef0e034f6135da!2m2!1d-79.8622704!2d36.0603741?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style={{ color: '#ffffff', textDecoration: 'underline', cursor: 'pointer' }}>
                   View on Map →
-                </Link>
+                </a>
               </div>
             </div>
           </div>
