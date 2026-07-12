@@ -204,12 +204,12 @@ export default function Page() {
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '24px' }}>
             {[
-              { name: 'Blue Cross Blue Shield', logo: 'https://thesvg.org/icons/blue-cross-blue-shield/default.svg' },
-              { name: 'United Healthcare', logo: 'https://thesvg.org/icons/unitedhealth-group/default.svg' },
-              { name: 'Aetna', logo: 'https://thesvg.org/icons/aetna/default.svg' },
-              { name: 'Cigna', logo: 'https://thesvg.org/icons/cigna/default.svg' },
-              { name: 'Medicare', logo: 'https://thesvg.org/icons/cms-medicare/default.svg' },
-              { name: 'Medicaid', logo: 'https://thesvg.org/icons/cms-medicaid/default.svg' },
+              { name: 'Blue Cross Blue Shield', logo: '/logos/blue-cross.png' },
+              { name: 'United Healthcare', logo: '/logos/united-healthcare.png' },
+              { name: 'Aetna', logo: '/logos/aetna.png' },
+              { name: 'Cigna', logo: '/logos/cigna.png' },
+              { name: 'Medicare', logo: '/logos/medicare.png' },
+              { name: 'Medicaid', logo: '/logos/medicaid.png' },
             ].map((insurance) => (
               <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '24px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '180px' }}>
                 <img src={insurance.logo} alt={insurance.name} style={{ height: '60px', marginBottom: '12px', objectFit: 'contain' }} />
