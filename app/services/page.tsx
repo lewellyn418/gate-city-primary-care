@@ -36,7 +36,7 @@ export default function Services() {
         </div>
 
         {/* Mobile Navigation Links */}
-        <div style={{ gap: '16px', padding: '12px 16px', borderTop: '1px solid #e2e8f0', display: 'none' }} className="md:hidden flex">
+        <div style={{ gap: '16px', padding: '12px 16px', borderTop: '1px solid #e2e8f0' }} className="flex md:hidden">
           <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Home
           </Link>
