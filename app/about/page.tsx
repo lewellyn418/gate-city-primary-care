@@ -11,7 +11,7 @@ export default function About() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '32px', backgroundColor: '#0052a3', borderRadius: '8px' }}>
               <Heart style={{ width: '20px', height: '20px', color: '#ffffff' }} />
             </div>
-            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px', display: 'none' }} className="sm:inline">Gate City Primary Care</span>
+            <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px' }}>Gate City Primary Care</span>
           </Link>
           
           <div style={{ gap: '32px' }} className="hidden md:flex">
