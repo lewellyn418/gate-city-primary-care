@@ -211,9 +211,9 @@ export default function Page() {
               { name: 'Medicare', logo: '/logos/medicare.png' },
               { name: 'Medicaid', logo: '/logos/medicaid.png' },
             ].map((insurance) => (
-              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="p-3 sm:p-4 md:p-8 min-h-[130px] sm:min-h-[160px] md:min-h-[220px]">
-                <img src={insurance.logo} alt={insurance.name} style={{ objectFit: 'contain' }} className="h-[50px] mb-1.5 sm:h-[60px] sm:mb-2 md:h-[110px] md:mb-4" />
-                <p style={{ fontWeight: 600, color: '#1a1a1a' }} className="text-[10px] sm:text-xs md:text-lg leading-tight">{insurance.name}</p>
+              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="p-4 sm:p-4 md:p-8 min-h-[160px] sm:min-h-[160px] md:min-h-[220px]">
+                <img src={insurance.logo} alt={insurance.name} style={{ objectFit: 'contain' }} className="h-[70px] mb-2 sm:h-[60px] sm:mb-2 md:h-[110px] md:mb-4" />
+                <p style={{ fontWeight: 600, color: '#1a1a1a' }} className="text-xs sm:text-xs md:text-lg leading-tight">{insurance.name}</p>
               </div>
             ))}
           </div>
