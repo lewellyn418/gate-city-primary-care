@@ -106,26 +106,40 @@ export default function Page() {
       </section>
 
       {/* About Section */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#f8fafc' }}>
+      <section style={{ padding: '80px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '48px', textAlign: 'center' }} className="md:text-4xl">About Our Practice</h2>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '48px' }} className="md:grid-cols-2">
-            <div>
-              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Our Mission</h3>
-              <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>
+          <h2 style={{ fontSize: '40px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px', textAlign: 'center' }} className="md:text-5xl">About Our Practice</h2>
+          <p style={{ textAlign: 'center', color: '#666666', marginBottom: '64px', fontSize: '18px' }}>Dedicated to providing compassionate, quality healthcare to the Triad community</p>
+          
+          <div style={{ display: 'grid', gap: '48px' }} className="grid-cols-1 md:grid-cols-2">
+            {/* Mission Card */}
+            <div style={{ backgroundColor: '#f0f5ff', borderRadius: '16px', padding: '40px', border: '2px solid #e0ebff' }}>
+              <h3 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px' }}>Our Mission</h3>
+              <p style={{ color: '#555555', lineHeight: 1.8, fontSize: '16px', margin: 0 }}>
                 We are committed to providing comprehensive, compassionate, and quality healthcare to our patients. Our goal is to build long-term relationships with our patients and help them achieve optimal health and wellness through evidence-based medicine and personalized care.
               </p>
-              <h3 style={{ fontSize: '24px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px', marginTop: '32px' }}>Why Choose Us?</h3>
+            </div>
+
+            {/* Why Choose Us Card */}
+            <div style={{ backgroundColor: '#f8fafc', borderRadius: '16px', padding: '40px', border: '2px solid #e2e8f0' }}>
+              <h3 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '28px' }}>Why Choose Us?</h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-                {['Board-certified physician', 'Comprehensive care', 'Personalized treatment plans', 'In-network with most insurers', 'Extended appointment times'].map((item) => (
-                  <li key={item} style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '12px' }}>
-                    <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
-                    <span style={{ color: '#4a5568' }}>{item}</span>
+                {[
+                  { icon: '✓', text: 'Board-certified physician' },
+                  { icon: '✓', text: 'Comprehensive care' },
+                  { icon: '✓', text: 'Personalized treatment plans' },
+                  { icon: '✓', text: 'In-network with most insurers' },
+                  { icon: '✓', text: 'Extended appointment times' }
+                ].map((item) => (
+                  <li key={item.text} style={{ display: 'flex', alignItems: 'flex-start', gap: '16px', marginBottom: '16px' }}>
+                    <div style={{ width: '28px', height: '28px', backgroundColor: '#0052a3', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ffffff', fontWeight: 'bold', fontSize: '16px', flexShrink: 0 }}>
+                      {item.icon}
+                    </div>
+                    <span style={{ color: '#333333', fontSize: '16px', fontWeight: 500, paddingTop: '4px' }}>{item.text}</span>
                   </li>
                 ))}
               </ul>
             </div>
-
           </div>
         </div>
       </section>
