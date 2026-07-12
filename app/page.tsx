@@ -44,11 +44,7 @@ export default function Page() {
               Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 15 years of medical experience and genuine care.
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }} className="sm:flex-row">
-              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'default' }}>
-                <Phone style={{ width: '20px', height: '20px' }} />
-                <span>Call for Appointment</span>
-              </div>
-              <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', border: '2px solid #0052a3', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
+              <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
                 Contact Us
               </Link>
             </div>
