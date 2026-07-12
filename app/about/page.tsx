@@ -14,7 +14,7 @@ export default function About() {
             <span style={{ fontWeight: 'bold', color: '#1a1a1a', fontSize: '18px', display: 'none' }} className="sm:inline">Gate City Primary Care</span>
           </Link>
           
-          <div style={{ display: 'none', gap: '32px' }} className="md:flex">
+          <div style={{ gap: '32px' }} className="hidden md:flex">
             <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
               Home
             </Link>
