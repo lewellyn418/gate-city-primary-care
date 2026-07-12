@@ -204,52 +204,59 @@ export default function About() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-foreground text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
+      <footer style={{ backgroundColor: '#1a1a1a', color: '#ffffff', padding: '48px 16px' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', marginBottom: '32px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px', paddingBottom: '32px', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
+            {/* Branding */}
             <div>
-              <h4 className="font-bold mb-4 flex items-center gap-2">
-                <Heart className="w-5 h-5 text-primary" />
-                Gate City Primary Care
-              </h4>
-              <p className="text-gray-300 text-sm">Quality healthcare for the Triad community.</p>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
+                <Heart style={{ width: '24px', height: '24px', color: '#ff0000' }} />
+                <h3 style={{ fontSize: '18px', fontWeight: 'bold', margin: 0 }}>Gate City Primary Care</h3>
+              </div>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>Quality healthcare for the Triad community.</p>
             </div>
+
+            {/* Quick Links */}
             <div>
-              <h4 className="font-bold mb-4">Quick Links</h4>
-              <nav className="space-y-2">
-                <Link href="/" className="block text-gray-300 hover:text-white transition-colors">
+              <h4 style={{ fontSize: '16px', fontWeight: 'bold', marginBottom: '16px', margin: '0 0 16px 0' }}>Quick Links</h4>
+              <nav style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <Link href="/" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   Home
                 </Link>
-                <Link href="/about" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/about" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   About
                 </Link>
-                <Link href="/services" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/services" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   Services
                 </Link>
-                <Link href="/contact" className="block text-gray-300 hover:text-white transition-colors">
+                <Link href="/contact" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   Contact
                 </Link>
               </nav>
             </div>
+
+            {/* Contact */}
             <div>
-              <h4 className="font-bold mb-4">Contact</h4>
-              <span className="block text-gray-300 mb-2">
-                (336) 579-2455
-              </span>
-              <p className="text-gray-300 text-sm">3411 W. Wendover Avenue Suite D</p>
-              <p className="text-gray-300 text-sm">Greensboro, NC 27407</p>
+              <h4 style={{ fontSize: '16px', fontWeight: 'bold', marginBottom: '16px', margin: '0 0 16px 0' }}>Contact</h4>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: '0 0 8px 0' }}>(336) 579-2455</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: '0 0 4px 0' }}>3411 W. Wendover Avenue Suite D</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>Greensboro, NC 27407</p>
             </div>
+
+            {/* Hours */}
             <div>
-              <h4 className="font-bold mb-4">Hours</h4>
-              <p className="text-gray-300 text-sm mb-2">Mon - Fri: 9:00 AM - 6:00 PM</p>
-              <p className="text-gray-300 text-sm">Sat - Sun: Closed</p>
+              <h4 style={{ fontSize: '16px', fontWeight: 'bold', marginBottom: '16px', margin: '0 0 16px 0' }}>Hours</h4>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: '0 0 8px 0' }}>Mon - Fri: 9:00 AM - 6:00 PM</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>Sat - Sun: Closed</p>
             </div>
           </div>
-          <div className="border-t border-gray-700 pt-8">
-            <p className="text-gray-300 text-sm text-center">
-              &copy; 2024 Gate City Primary Care Center. All rights reserved.
-            </p>
-          </div>
+        </div>
+
+        {/* Copyright */}
+        <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
+          <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>
+            &copy; 2024 Gate City Primary Care Center. All rights reserved.
+          </p>
         </div>
       </footer>
     </div>
