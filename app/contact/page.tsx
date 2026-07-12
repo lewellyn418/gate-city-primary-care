@@ -110,8 +110,7 @@ export default function Contact() {
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Hours</h3>
                     <p style={{ color: '#4a5568', fontSize: '14px', marginBottom: '4px' }}>Mon - Fri: 8:00 AM - 5:00 PM</p>
-                    <p style={{ color: '#4a5568', fontSize: '14px', marginBottom: '4px' }}>Sat: By Appointment</p>
-                    <p style={{ color: '#4a5568', fontSize: '14px' }}>Sun: Closed</p>
+                    <p style={{ color: '#4a5568', fontSize: '14px' }}>Sat - Sun: Closed</p>
                   </div>
                 </div>
               </div>

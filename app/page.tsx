@@ -122,8 +122,7 @@ export default function Page() {
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
                   {[
                     { day: 'Monday - Friday', time: '8:00 AM - 5:00 PM' },
-                    { day: 'Saturday', time: 'By Appointment' },
-                    { day: 'Sunday', time: 'Closed' },
+                    { day: 'Saturday - Sunday', time: 'Closed' },
                   ].map((schedule) => (
                     <div key={schedule.day} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '16px', borderBottom: '1px solid #e2e8f0' }}>
                       <span style={{ fontWeight: 600, color: '#1a1a1a' }}>{schedule.day}</span>
@@ -275,8 +274,7 @@ export default function Page() {
             <div>
               <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Hours</h4>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Mon - Fri: 8:00 AM - 5:00 PM</p>
-              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Sat: By Appointment</p>
-              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Sun: Closed</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Sat - Sun: Closed</p>
             </div>
           </div>
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '32px' }}>

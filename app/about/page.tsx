@@ -242,8 +242,7 @@ export default function About() {
             <div>
               <h4 className="font-bold mb-4">Hours</h4>
               <p className="text-gray-300 text-sm mb-2">Mon - Fri: 8:00 AM - 5:00 PM</p>
-              <p className="text-gray-300 text-sm mb-2">Sat: By Appointment</p>
-              <p className="text-gray-300 text-sm">Sun: Closed</p>
+              <p className="text-gray-300 text-sm">Sat - Sun: Closed</p>
             </div>
           </div>
           <div className="border-t border-gray-700 pt-8">
