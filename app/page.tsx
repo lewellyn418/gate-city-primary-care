@@ -202,7 +202,7 @@ export default function Page() {
           <p style={{ textAlign: 'center', color: '#4a5568', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
             We are in-network with most major insurance providers. If you do not see your insurance listed below, please don&apos;t hesitate to contact our office.
           </p>
-          <div style={{ display: 'grid', gap: '12px' }} className="grid-cols-2 sm:grid-cols-3 md:grid-cols-6">
+          <div style={{ display: 'grid', gap: '12px' }} className="grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-6 md:gap-6">
             {[
               { name: 'Blue Cross Blue Shield', logo: '/logos/blue-cross.png' },
               { name: 'United Healthcare', logo: '/logos/united-healthcare.png' },
@@ -211,9 +211,9 @@ export default function Page() {
               { name: 'Medicare', logo: '/logos/medicare.png' },
               { name: 'Medicaid', logo: '/logos/medicaid.png' },
             ].map((insurance) => (
-              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '12px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '130px', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="sm:min-h-[160px] md:min-h-[140px]">
-                <img src={insurance.logo} alt={insurance.name} style={{ height: '50px', marginBottom: '6px', objectFit: 'contain' }} className="sm:h-[60px] md:h-[70px]" />
-                <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '10px' }} className="sm:text-xs md:text-sm">{insurance.name}</p>
+              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '12px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '130px', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="sm:min-h-[160px] md:min-h-[170px] md:p-6 md:rounded-lg md:shadow-md">
+                <img src={insurance.logo} alt={insurance.name} style={{ height: '50px', marginBottom: '6px', objectFit: 'contain' }} className="sm:h-[60px] md:h-[80px]" />
+                <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '10px' }} className="sm:text-xs md:text-base">{insurance.name}</p>
               </div>
             ))}
           </div>
