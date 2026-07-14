@@ -21,33 +21,35 @@ export default function Contact() {
     setFormData((prev) => ({ ...prev, [name]: value }))
   }
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setLoading(true)
     setError('')
 
     try {
-      console.log('[v0] Form data being sent:', formData)
-      
-      const response = await fetch('/api/contact', {
+      const formElement = e.currentTarget
+      const submitData = new FormData()
+      submitData.append('name', formData.name)
+      submitData.append('email', formData.email)
+      submitData.append('_subject', formData.subject)
+      submitData.append('message', formData.message)
+      if (formData.phone) {
+        submitData.append('phone', formData.phone)
+      }
+      submitData.append('_captcha', 'false')
+
+      const response = await fetch('https://formsubmit.co/ajax/info@gatecityprimarycarecenter.com', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
+        body: submitData,
       })
 
-      console.log('[v0] API response status:', response.status)
-      const result = await response.json()
-      console.log('[v0] API response:', result)
-
-      if (!response.ok) {
-        throw new Error(result.error || 'Failed to send message')
+      if (response.ok) {
+        setSubmitted(true)
+        setFormData({ name: '', email: '', phone: '', subject: '', message: '' })
+        setTimeout(() => setSubmitted(false), 3000)
+      } else {
+        throw new Error('Failed to send')
       }
-
-      setSubmitted(true)
-      setFormData({ name: '', email: '', phone: '', subject: '', message: '' })
-      setTimeout(() => setSubmitted(false), 3000)
     } catch (err) {
       setError('Failed to send message. Please try again.')
       console.error('Form submission error:', err)
