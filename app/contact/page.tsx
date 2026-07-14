@@ -27,22 +27,37 @@ export default function Contact() {
     setError('')
 
     try {
-      const formDataToSend = new FormData()
-      formDataToSend.append('name', formData.name)
-      formDataToSend.append('email', formData.email)
-      formDataToSend.append('phone', formData.phone)
-      formDataToSend.append('subject', formData.subject)
-      formDataToSend.append('message', formData.message)
-      formDataToSend.append('_captcha', 'false')
-      formDataToSend.append('_next', window.location.href)
+      const emailContent = `
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Subject: ${formData.subject}
 
-      const response = await fetch('https://formsubmit.co/info@gatecityprimarycarecenter.com', {
+Message:
+${formData.message}
+      `
+
+      // Send to practice email
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        body: formDataToSend,
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: '5c90f8b5-0e37-4eb0-99ce-72e0f2ad0d1b',
+          from_name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          subject: formData.subject,
+          message: emailContent,
+        }),
       })
 
-      if (!response.ok) {
-        throw new Error('Failed to send message')
+      const result = await response.json()
+
+      if (!result.success) {
+        throw new Error(result.message || 'Failed to send message')
       }
 
       setSubmitted(true)
