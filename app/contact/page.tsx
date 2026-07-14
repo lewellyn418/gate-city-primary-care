@@ -31,11 +31,11 @@ export default function Contact() {
       fd.append('name', formData.name)
       fd.append('email', formData.email)
       fd.append('phone', formData.phone)
-      fd.append('_subject', formData.subject)
+      fd.append('subject', formData.subject)
       fd.append('message', formData.message)
-      fd.append('_captcha', 'false')
+      fd.append('email_to', 'info@gatecityprimarycarecenter.com')
 
-      const response = await fetch('https://formsubmit.co/info@gatecityprimarycarecenter.com', {
+      const response = await fetch('https://basin.io/api/v1/emails', {
         method: 'POST',
         body: fd,
       })
