@@ -27,12 +27,18 @@ export default function Contact() {
     setError('')
 
     try {
-      const response = await fetch('/api/contact', {
+      const formDataToSend = new FormData()
+      formDataToSend.append('name', formData.name)
+      formDataToSend.append('email', formData.email)
+      formDataToSend.append('phone', formData.phone)
+      formDataToSend.append('subject', formData.subject)
+      formDataToSend.append('message', formData.message)
+      formDataToSend.append('_captcha', 'false')
+      formDataToSend.append('_next', window.location.href)
+
+      const response = await fetch('https://formsubmit.co/info@gatecityprimarycarecenter.com', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
+        body: formDataToSend,
       })
 
       if (!response.ok) {
