@@ -125,7 +125,6 @@ export default function Services() {
               <div style={{ padding: '28px' }}>
                 <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>D.O.T. Annual Exams</h3>
                 <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>Get Your DOT Examination & Keep On Truckin'! Starting at $99.99.</p>
-                <a href="#" style={{ color: '#0052a3', fontWeight: 600, textDecoration: 'none', fontSize: '16px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>LEARN MORE</a>
               </div>
             </div>
 
@@ -135,7 +134,6 @@ export default function Services() {
               <div style={{ padding: '28px' }}>
                 <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>teleHealth appointments</h3>
                 <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>We&apos;re offering teleHealth appointments for your convenience. HIPAA compliant video conferencing between you and Dr. Bakare, that can be done from the comfort of your home or workplace.</p>
-                <a href="#" style={{ color: '#0052a3', fontWeight: 600, textDecoration: 'none', fontSize: '16px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>LEARN MORE</a>
               </div>
             </div>
           </div>
