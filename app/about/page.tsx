@@ -49,10 +49,10 @@ export default function About() {
       </nav>
 
       {/* Hero */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#17a2a2' }}>
+      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '12px' }}>Meet Our Staff</h1>
-          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', margin: 0 }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Meet Our Staff</h1>
+          <p style={{ fontSize: '18px', color: '#4a5568', margin: 0 }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
         </div>
       </section>
 
