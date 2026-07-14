@@ -27,37 +27,18 @@ export default function Contact() {
     setError('')
 
     try {
-      const emailContent = `
-Name: ${formData.name}
-Email: ${formData.email}
-Phone: ${formData.phone}
-Subject: ${formData.subject}
-
-Message:
-${formData.message}
-      `
-
-      // Send to practice email
-      const response = await fetch('https://api.web3forms.com/submit', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          Accept: 'application/json',
         },
-        body: JSON.stringify({
-          access_key: '5c90f8b5-0e37-4eb0-99ce-72e0f2ad0d1b',
-          from_name: formData.name,
-          email: formData.email,
-          phone: formData.phone,
-          subject: formData.subject,
-          message: emailContent,
-        }),
+        body: JSON.stringify(formData),
       })
 
       const result = await response.json()
 
-      if (!result.success) {
-        throw new Error(result.message || 'Failed to send message')
+      if (!response.ok) {
+        throw new Error(result.error || 'Failed to send message')
       }
 
       setSubmitted(true)
