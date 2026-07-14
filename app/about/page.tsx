@@ -49,14 +49,14 @@ export default function About() {
       </nav>
 
       {/* Hero */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+      <section style={{ padding: '32px 16px 24px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Meet Our Staff</h1>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '0px' }}>Meet Our Staff</h1>
         </div>
       </section>
 
       {/* About Doctor */}
-      <section style={{ padding: '80px 16px', backgroundColor: '#ffffff' }}>
+      <section style={{ padding: '48px 16px 80px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <div style={{ display: 'grid', gridTemplateColumns: '300px 1fr', gap: '60px', alignItems: 'start' }}>
             {/* Doctor Image */}
