@@ -1,3 +1,5 @@
+'use client'
+
 import Link from 'next/link'
 import { Award, Heart, Phone } from 'lucide-react'
 
