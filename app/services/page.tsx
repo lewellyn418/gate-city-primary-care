@@ -7,43 +7,43 @@ export default function Services() {
   return (
     <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '2px solid #0052a3', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#17a2a2', borderBottom: 'none', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '70px' }}>
 
           
           <div style={{ display: 'flex', gap: '48px', alignItems: 'center' }} className="hidden md:flex">
-            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
+            <Link href="/" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Home
             </Link>
-            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
+            <Link href="/about" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Meet Our Staff
             </Link>
-            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
+            <Link href="/services" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Services
             </Link>
-            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
+            <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Contact
             </Link>
           </div>
 
-          <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '10px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '6px', textDecoration: 'none', fontWeight: 600, fontSize: '15px', cursor: 'pointer', transition: 'all 0.3s ease', boxShadow: '0 2px 6px rgba(0, 82, 163, 0.2)' }} onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#003d7a'; e.currentTarget.style.boxShadow = '0 4px 12px rgba(0, 82, 163, 0.3)'; }} onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#0052a3'; e.currentTarget.style.boxShadow = '0 2px 6px rgba(0, 82, 163, 0.2)'; }}>
+          <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '10px 24px', backgroundColor: '#ffffff', color: '#17a2a2', borderRadius: '6px', textDecoration: 'none', fontWeight: 600, fontSize: '15px', cursor: 'pointer', transition: 'all 0.3s ease', boxShadow: '0 2px 6px rgba(0, 0, 0, 0.1)' }} onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#f0f0f0'; e.currentTarget.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)'; }} onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#ffffff'; e.currentTarget.style.boxShadow = '0 2px 6px rgba(0, 0, 0, 0.1)'; }}>
             Patient Portal
           </a>
 
         </div>
 
         {/* Mobile Navigation Links */}
-        <div style={{ gap: '16px', padding: '12px 16px', borderTop: '1px solid #e2e8f0' }} className="flex md:hidden">
-          <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
+        <div style={{ gap: '16px', padding: '12px 16px', borderTop: '1px solid rgba(255,255,255,0.2)', backgroundColor: '#17a2a2' }} className="flex md:hidden">
+          <Link href="/" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Home
           </Link>
-          <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
+          <Link href="/about" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Meet Our Staff
           </Link>
-          <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
+          <Link href="/services" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Services
           </Link>
-          <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
+          <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Contact
           </Link>
         </div>
