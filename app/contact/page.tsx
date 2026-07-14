@@ -27,6 +27,8 @@ export default function Contact() {
     setError('')
 
     try {
+      console.log('[v0] Form data being sent:', formData)
+      
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
@@ -35,7 +37,9 @@ export default function Contact() {
         body: JSON.stringify(formData),
       })
 
+      console.log('[v0] API response status:', response.status)
       const result = await response.json()
+      console.log('[v0] API response:', result)
 
       if (!response.ok) {
         throw new Error(result.error || 'Failed to send message')

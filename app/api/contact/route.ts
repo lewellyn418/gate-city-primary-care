@@ -16,6 +16,8 @@ export async function POST(request: Request) {
     formData.append('message', message)
     formData.append('_captcha', 'false')
 
+    console.log('[v0] Sending to FormSubmit with data:', { name, email, phone, subject })
+    
     const response = await fetch('https://formsubmit.co/info@gatecityprimarycarecenter.com', {
       method: 'POST',
       headers: {
@@ -24,13 +26,17 @@ export async function POST(request: Request) {
       body: formData,
     })
 
+    console.log('[v0] FormSubmit response status:', response.status)
+    const responseText = await response.text()
+    console.log('[v0] FormSubmit response:', responseText)
+
     if (!response.ok) {
-      throw new Error('Failed to send message')
+      throw new Error(`FormSubmit failed with status ${response.status}`)
     }
 
     return Response.json({ success: true, message: 'Message sent successfully' })
   } catch (error) {
-    console.error('Email error:', error)
-    return Response.json({ error: 'Failed to send message' }, { status: 500 })
+    console.error('[v0] Email error:', error)
+    return Response.json({ error: 'Failed to send message', details: String(error) }, { status: 500 })
   }
 }
