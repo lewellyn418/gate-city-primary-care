@@ -215,12 +215,12 @@ export default function Page() {
               <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>9:00 AM - 6:00 PM</p>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0', marginBottom: '20px' }}>
-              <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Saturday - Sunday</p>
-              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>Closed</p>
-            </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Closed for Lunch</p>
               <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>1:00 PM - 2:00 PM</p>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Saturday - Sunday</p>
+              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>Closed</p>
             </div>
           </div>
 
