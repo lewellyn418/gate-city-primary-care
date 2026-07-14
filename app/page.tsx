@@ -49,6 +49,13 @@ export default function Page() {
         </div>
       </nav>
 
+      {/* Community Section */}
+      <section style={{ padding: '60px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <img src="/community-group.png" alt="Our diverse community" style={{ width: '100%', height: 'auto', borderRadius: '12px', objectFit: 'cover' }} />
+        </div>
+      </section>
+
       {/* Hero Section */}
       <section style={{ position: 'relative', overflow: 'hidden', backgroundColor: '#f0f4f9', padding: '80px 16px', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gap: '48px', alignItems: 'center' }} className="grid-cols-1 md:grid-cols-2">
