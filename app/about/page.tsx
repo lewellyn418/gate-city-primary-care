@@ -59,22 +59,28 @@ export default function About() {
       {/* About Doctor */}
       <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '48px', alignItems: 'start' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '48px', alignItems: 'start' }}>
+            {/* Doctor Image */}
             <div>
-              <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Dr. M.B. Bakare</h2>
-              <p style={{ fontSize: '18px', fontWeight: 600, color: '#0052a3', marginBottom: '24px' }}>MD, FACP, FHM, FCFP (SA)</p>
-              
-              <div style={{ color: '#4a5568', lineHeight: '1.6', display: 'flex', flexDirection: 'column', gap: '16px' }}>
-                <p>Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
-
-                <p>Dr. Bakare completed his medical degree and residency training in Internal Medicine at prestigious institutions, where he developed a passion for primary care and patient advocacy. His clinical expertise spans chronic disease management, preventive care, and acute illness management.</p>
-
-                <p>Outside of clinical practice, Dr. Bakare is committed to medical education and stays current with the latest advances in medicine through continuous professional development. He believes in building strong doctor-patient relationships based on trust, respect, and open communication.</p>
-              </div>
+              <img src="/dr-bakare.png" alt="Dr. M.B. Bakare" style={{ width: '100%', height: 'auto', borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.1)', objectFit: 'cover' }} />
             </div>
 
+            {/* Biography and Honors */}
             <div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+                {/* Doctor Info */}
+                <div>
+                  <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Dr. M.B. Bakare</h2>
+                  <p style={{ fontSize: '18px', fontWeight: 600, color: '#0052a3', marginBottom: '24px' }}>MD, FACP, FHM, FCFP (SA)</p>
+                  
+                  <div style={{ color: '#4a5568', lineHeight: '1.6', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                    <p>Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
+
+                    <p>Dr. Bakare completed his medical degree and residency training in Internal Medicine at prestigious institutions, where he developed a passion for primary care and patient advocacy. His clinical expertise spans chronic disease management, preventive care, and acute illness management.</p>
+
+                    <p>Outside of clinical practice, Dr. Bakare is committed to medical education and stays current with the latest advances in medicine through continuous professional development. He believes in building strong doctor-patient relationships based on trust, respect, and open communication.</p>
+                  </div>
+                </div>
                 {/* Honors */}
                 <div style={{ backgroundColor: '#f0f4f9', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
                   <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
