@@ -50,10 +50,8 @@ export default function Page() {
       </nav>
 
       {/* Community Section */}
-      <section style={{ padding: '60px 16px', backgroundColor: '#ffffff' }}>
-        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <img src="/community-group.png" alt="Our diverse community" style={{ width: '100%', height: 'auto', borderRadius: '12px', objectFit: 'cover' }} />
-        </div>
+      <section style={{ padding: '0', backgroundColor: '#ffffff', overflow: 'hidden' }}>
+        <img src="/community-group.png" alt="Our diverse community" style={{ width: '100%', height: 'auto', display: 'block', objectFit: 'cover' }} />
       </section>
 
       {/* Hero Section */}
