@@ -65,45 +65,54 @@ export default function Services() {
               {
                 title: 'Primary Care',
                 description: 'Comprehensive healthcare services for ongoing medical needs.',
-                items: ['Annual physical exams', 'Chronic disease management', 'Preventive care', 'Health monitoring']
+                items: ['Annual physical exams', 'Chronic disease management', 'Preventive care', 'Health monitoring'],
+                image: '/service-primary-care.png'
               },
               {
                 title: 'Acute Care',
                 description: 'Treatment for sudden illnesses and injuries.',
-                items: ['Illness diagnosis and treatment', 'Minor injury care', 'Diagnostic testing', 'Urgent appointments']
+                items: ['Illness diagnosis and treatment', 'Minor injury care', 'Diagnostic testing', 'Urgent appointments'],
+                image: '/service-acute-care.png'
               },
               {
                 title: 'Preventive Care',
                 description: 'Services designed to keep you healthy.',
-                items: ['Wellness exams', 'Immunizations', 'Health screenings', 'Lifestyle counseling']
+                items: ['Wellness exams', 'Immunizations', 'Health screenings', 'Lifestyle counseling'],
+                image: '/service-preventive-care.png'
               },
               {
                 title: 'Chronic Disease Management',
                 description: 'Ongoing care for long-term health conditions.',
-                items: ['Diabetes management', 'Hypertension control', 'Heart disease care', 'Other conditions']
+                items: ['Diabetes management', 'Hypertension control', 'Heart disease care', 'Other conditions'],
+                image: '/service-chronic-disease.png'
               },
               {
                 title: 'Patient Education',
                 description: 'We believe informed patients make better health decisions.',
-                items: ['Disease education', 'Medication guidance', 'Lifestyle support', 'Health resources']
+                items: ['Disease education', 'Medication guidance', 'Lifestyle support', 'Health resources'],
+                image: '/service-patient-education.png'
               },
               {
                 title: 'Specialty Referrals',
                 description: 'Expert referrals when specialized care is needed.',
-                items: ['Cardiology', 'Dermatology', 'Orthopedics', 'Other specialists']
+                items: ['Cardiology', 'Dermatology', 'Orthopedics', 'Other specialists'],
+                image: '/service-specialty-referrals.png'
               }
             ].map((service, idx) => (
-              <div key={idx} style={{ backgroundColor: '#f8fafc', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
-                <h3 style={{ fontSize: '22px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{service.title}</h3>
-                <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>{service.description}</p>
-                <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-                  {service.items.map((item, i) => (
-                    <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '12px', color: '#4a5568' }}>
-                      <div style={{ width: '6px', height: '6px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '8px', flexShrink: 0 }}></div>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
+              <div key={idx} style={{ backgroundColor: '#ffffff', borderRadius: '12px', overflow: 'hidden', border: '1px solid #e2e8f0', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
+                <img src={service.image} alt={service.title} style={{ width: '100%', height: '200px', objectFit: 'cover' }} />
+                <div style={{ padding: '28px' }}>
+                  <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>{service.title}</h3>
+                  <p style={{ color: '#4a5568', marginBottom: '20px', lineHeight: 1.6, fontSize: '14px' }}>{service.description}</p>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                    {service.items.map((item, i) => (
+                      <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '10px', color: '#4a5568', fontSize: '14px' }}>
+                        <div style={{ width: '6px', height: '6px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '6px', flexShrink: 0 }}></div>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             ))}
           </div>
