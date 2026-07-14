@@ -49,45 +49,45 @@ export default function About() {
       </nav>
 
       {/* Hero */}
-      <section style={{ padding: '48px 16px', backgroundColor: '#f0f4f9', backgroundImage: 'linear-gradient(to bottom right, #e8f1f9, #ffffff)' }}>
+      <section style={{ padding: '64px 16px', backgroundColor: '#17a2a2' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Meet Our Staff</h1>
-          <p style={{ fontSize: '18px', color: '#4a5568' }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '12px' }}>Meet Our Staff</h1>
+          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', margin: 0 }}>Meet Dr. M.B. Bakare and discover our commitment to excellence in primary care.</p>
         </div>
       </section>
 
       {/* About Doctor */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#ffffff' }}>
+      <section style={{ padding: '80px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '48px', alignItems: 'start' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '300px 1fr', gap: '60px', alignItems: 'start' }}>
             {/* Doctor Image */}
             <div>
-              <img src="/dr-bakare.png" alt="Dr. M.B. Bakare" style={{ width: '100%', height: 'auto', borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.1)', objectFit: 'cover' }} />
+              <img src="/dr-bakare.png" alt="Dr. M.B. Bakare" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
             </div>
 
             {/* Biography and Honors */}
             <div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
                 {/* Doctor Info */}
                 <div>
-                  <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '16px' }}>Dr. M.B. Bakare</h2>
-                  <p style={{ fontSize: '18px', fontWeight: 600, color: '#0052a3', marginBottom: '24px' }}>MD, FACP, FHM, FCFP (SA)</p>
+                  <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Dr. M.B. Bakare</h2>
+                  <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '28px', letterSpacing: '0.5px' }}>MD, FACP, FHM, FCFP (SA)</p>
                   
-                  <div style={{ color: '#4a5568', lineHeight: '1.6', display: 'flex', flexDirection: 'column', gap: '16px' }}>
-                    <p>Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
+                  <div style={{ color: '#4a5568', lineHeight: '1.8', display: 'flex', flexDirection: 'column', gap: '18px', fontSize: '16px' }}>
+                    <p style={{ margin: 0 }}>Dr. M.B. Bakare is a board-certified internal medicine physician with over 15 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
 
-                    <p>Dr. Bakare completed his medical degree and residency training in Internal Medicine at prestigious institutions, where he developed a passion for primary care and patient advocacy. His clinical expertise spans chronic disease management, preventive care, and acute illness management.</p>
+                    <p style={{ margin: 0 }}>Dr. Bakare completed his medical degree and residency training in Internal Medicine at prestigious institutions, where he developed a passion for primary care and patient advocacy. His clinical expertise spans chronic disease management, preventive care, and acute illness management.</p>
 
-                    <p>Outside of clinical practice, Dr. Bakare is committed to medical education and stays current with the latest advances in medicine through continuous professional development. He believes in building strong doctor-patient relationships based on trust, respect, and open communication.</p>
+                    <p style={{ margin: 0 }}>Outside of clinical practice, Dr. Bakare is committed to medical education and stays current with the latest advances in medicine through continuous professional development. He believes in building strong doctor-patient relationships based on trust, respect, and open communication.</p>
                   </div>
                 </div>
                 {/* Honors */}
-                <div style={{ backgroundColor: '#f0f4f9', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
-                  <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <Award style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
+                  <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '10px', margin: '0 0 24px 0' }}>
+                    <Award style={{ width: '20px', height: '20px', color: '#17a2a2', flexShrink: 0 }} />
                     Honors & Awards
                   </h3>
-                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
                     {[
                       'Board Certified, American Board of Internal Medicine',
                       'Recognition for Excellence in Patient Care',
@@ -95,25 +95,25 @@ export default function About() {
                       'Active Member, NC Medical Society',
                     ].map((honor) => (
                       <li key={honor} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                        <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '6px', flexShrink: 0 }}></div>
-                        <span style={{ color: '#4a5568' }}>{honor}</span>
+                        <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
+                        <span style={{ color: '#4a5568', fontSize: '15px' }}>{honor}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
                 {/* Professional Affiliations */}
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '8px', padding: '32px', border: '1px solid #e2e8f0' }}>
-                  <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '20px' }}>Professional Affiliations</h3>
-                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
+                  <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '24px', margin: '0 0 24px 0' }}>Professional Affiliations</h3>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
                     {[
                       'American Medical Association',
                       'American College of Physicians',
                       'North Carolina Medical Society',
                       'Guilford County Medical Society',
                     ].map((affiliation) => (
-                      <li key={affiliation} style={{ display: 'flex', alignItems: 'center', gap: '12px', color: '#4a5568' }}>
-                        <div style={{ width: '8px', height: '8px', backgroundColor: '#0052a3', borderRadius: '50%' }}></div>
+                      <li key={affiliation} style={{ display: 'flex', alignItems: 'center', gap: '12px', color: '#4a5568', fontSize: '15px' }}>
+                        <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%' }}></div>
                         {affiliation}
                       </li>
                     ))}
