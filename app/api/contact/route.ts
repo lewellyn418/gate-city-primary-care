@@ -7,25 +7,25 @@ export async function POST(request: Request) {
       return Response.json({ error: 'Missing required fields' }, { status: 400 })
     }
 
-    // Send to formspree.io - Free service that doesn't require API keys
-    const response = await fetch('https://formspree.io/f/xyzblqvw', {
+    // Send to FormSubmit - Free service that doesn't require API keys
+    const formData = new URLSearchParams()
+    formData.append('name', name)
+    formData.append('email', email)
+    formData.append('phone', phone || 'Not provided')
+    formData.append('subject', subject)
+    formData.append('message', message)
+    formData.append('_captcha', 'false')
+
+    const response = await fetch('https://formsubmit.co/info@gatecityprimarycarecenter.com', {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',
+        'Content-Type': 'application/x-www-form-urlencoded',
       },
-      body: JSON.stringify({
-        name,
-        email,
-        phone: phone || 'Not provided',
-        subject,
-        message,
-      }),
+      body: formData,
     })
 
-    const result = await response.json()
-
     if (!response.ok) {
-      throw new Error(result.error || 'Failed to send message')
+      throw new Error('Failed to send message')
     }
 
     return Response.json({ success: true, message: 'Message sent successfully' })
