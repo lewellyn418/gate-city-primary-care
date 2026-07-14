@@ -34,18 +34,18 @@ export default function RootLayout({
           </p>
         </div>
 
-        {/* Header with Logo and Call to Action */}
-        <header style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', padding: '20px 16px' }}>
-          <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        {/* Professional Header with Background */}
+        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', padding: '30px 16px', minHeight: '180px', display: 'flex', alignItems: 'center' }}>
+          <div style={{ maxWidth: '80rem', margin: '0 auto', width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             {/* Logo Section */}
             <div>
-              <img src="/gate-city-logo.png" alt="Gate City Primary Care Center" style={{ height: '120px', width: 'auto' }} />
+              <img src="/gate-city-logo.png" alt="Gate City Primary Care Center" style={{ height: '140px', width: 'auto' }} />
             </div>
 
             {/* Call to Action Section */}
-            <div style={{ textAlign: 'right' }}>
-              <p style={{ fontSize: '14px', color: '#1a1a1a', fontWeight: 600, margin: '0 0 8px 0', letterSpacing: '0.5px' }}>CALL FOR APPOINTMENT</p>
-              <a href="tel:336-579-2455" style={{ fontSize: '28px', fontWeight: 'bold', color: '#dc143c', textDecoration: 'none' }}>336-579-2455</a>
+            <div style={{ textAlign: 'right', paddingRight: '40px' }}>
+              <p style={{ fontSize: '14px', color: '#1a1a1a', fontWeight: 600, margin: '0 0 8px 0', letterSpacing: '1px' }}>CALL FOR APPOINTMENT</p>
+              <a href="tel:336-579-2455" style={{ fontSize: '32px', fontWeight: 'bold', color: '#dc143c', textDecoration: 'none' }}>336-579-2455</a>
             </div>
           </div>
         </header>
