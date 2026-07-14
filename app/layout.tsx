@@ -27,13 +27,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background">
       <body className={`${geist.className} antialiased`}>
-        {/* Gold Banner with Mission Statement */}
-        <div style={{ backgroundColor: '#d4a82f', padding: '12px 16px', textAlign: 'center' }}>
-          <p style={{ color: '#ffffff', fontSize: '14px', fontWeight: 600, margin: 0, letterSpacing: '0.5px' }}>
-            DEDICATED TO DELIVERING COMPASSIONATE AND QUALITY CARE FOR ADOLESCENTS AND ADULTS IN OUR TRIAD COMMUNITY.
-          </p>
-        </div>
-
         {/* Professional Header with Background */}
         <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', padding: '30px 16px', minHeight: '180px', display: 'flex', alignItems: 'center' }}>
           <div style={{ maxWidth: '80rem', margin: '0 auto', width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
