@@ -1,4 +1,6 @@
-import nodemailer from 'nodemailer'
+import { Resend } from 'resend'
+
+const resend = new Resend(process.env.RESEND_API_KEY)
 
 export async function POST(request: Request) {
   try {
@@ -9,19 +11,9 @@ export async function POST(request: Request) {
       return Response.json({ error: 'Missing required fields' }, { status: 400 })
     }
 
-    // Create a transporter using Gmail SMTP
-    // For production, use environment variables for sensitive data
-    const transporter = nodemailer.createTransport({
-      service: 'gmail',
-      auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASSWORD,
-      },
-    })
-
     // Email to the practice
-    const mailOptions = {
-      from: process.env.EMAIL_USER,
+    await resend.emails.send({
+      from: 'Contact Form <onboarding@resend.dev>',
       to: 'info@gatecityprimarycarecenter.com',
       subject: `New Contact Form Submission: ${subject}`,
       html: `
@@ -33,25 +25,20 @@ export async function POST(request: Request) {
         <p><strong>Message:</strong></p>
         <p>${message.replace(/\n/g, '<br>')}</p>
       `,
-    }
+    })
 
-    // Send the email
-    await transporter.sendMail(mailOptions)
-
-    // Optional: Send confirmation email to user
-    const confirmationEmail = {
-      from: process.env.EMAIL_USER,
+    // Send confirmation email to user
+    await resend.emails.send({
+      from: 'Gate City Primary Care Center <onboarding@resend.dev>',
       to: email,
       subject: 'We received your message',
       html: `
-        <h2>Thank you for contacting Gate City Primary Care Center Center</h2>
+        <h2>Thank you for contacting Gate City Primary Care Center</h2>
         <p>Hi ${name},</p>
         <p>We have received your message and will get back to you as soon as possible.</p>
-        <p>Best regards,<br>Gate City Primary Care Center Center Team</p>
+        <p>Best regards,<br>Gate City Primary Care Center Team</p>
       `,
-    }
-
-    await transporter.sendMail(confirmationEmail)
+    })
 
     return Response.json({ success: true, message: 'Email sent successfully' })
   } catch (error) {
