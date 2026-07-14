@@ -176,6 +176,43 @@ export default function Contact() {
             </div>
 
 
+            {/* Why Choose Us */}
+            <div>
+              <h2 style={{ fontSize: '28px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '32px' }}>Why Choose Us</h2>
+              
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+                {[
+                  { title: 'Expert Care', description: 'Board-certified physician with 15+ years of experience providing quality healthcare.' },
+                  { title: 'Patient-Focused', description: 'We prioritize building long-term relationships with our patients and their families.' },
+                  { title: 'Comprehensive Services', description: 'From preventive care to acute care services, we handle all your primary care needs.' },
+                  { title: 'Convenient Hours', description: 'Extended appointment times and flexible scheduling to fit your busy lifestyle.' },
+                  { title: 'Insurance Friendly', description: 'In-network with most major insurance carriers for convenient billing.' },
+                  { title: 'Modern Facilities', description: 'State-of-the-art equipment and comfortable environment for your peace of mind.' },
+                ].map((item) => (
+                  <div key={item.title} style={{ padding: '16px', backgroundColor: '#f0f4f9', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+                    <h3 style={{ fontSize: '16px', fontWeight: 'bold', color: '#0052a3', marginBottom: '8px', margin: '0 0 8px 0' }}>{item.title}</h3>
+                    <p style={{ color: '#4a5568', fontSize: '14px', margin: 0 }}>{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section style={{ padding: '80px 16px', backgroundColor: '#0052a3' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
+          <h2 style={{ fontSize: '40px', fontWeight: 'bold', color: '#ffffff', marginBottom: '16px' }} className="md:text-5xl">Ready to Get Started?</h2>
+          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '48rem', margin: '0 auto 32px' }}>Schedule your appointment today or reach out with any questions. We&apos;re here to help you achieve optimal health and wellness.</p>
+          
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center' }} className="sm:flex-row sm:justify-center">
+            <a href="tel:(336) 579-2455" style={{ padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', display: 'inline-block' }}>
+              Call (336) 579-2455
+            </a>
+            <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '14px 32px', backgroundColor: 'rgba(255,255,255,0.2)', color: '#ffffff', border: '2px solid #ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', display: 'inline-block' }}>
+              Access Patient Portal
+            </a>
           </div>
         </div>
       </section>
