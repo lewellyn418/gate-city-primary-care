@@ -8,10 +8,10 @@ export default function Page() {
     <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
       <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#17a2a2', borderBottom: 'none', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
-        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '70px' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'center', alignItems: 'center', height: '70px', gap: '64px' }}>
 
           
-          <div style={{ display: 'flex', gap: '32px', alignItems: 'center' }} className="hidden md:flex">
+          <div style={{ display: 'flex', gap: '48px', alignItems: 'center' }} className="hidden md:flex">
             <Link href="/" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease', position: 'relative' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Home
             </Link>
