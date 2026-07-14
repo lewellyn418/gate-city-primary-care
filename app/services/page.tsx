@@ -123,9 +123,7 @@ export default function Services() {
               <Phone style={{ width: '20px', height: '20px' }} />
               (336) 579-2455
             </div>
-            <Link href="/contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', border: '2px solid #ffffff', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
-              Contact Form
-            </Link>
+
           </div>
         </div>
       </section>
