@@ -27,20 +27,15 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background">
       <body className={`${geist.className} antialiased`}>
-        {/* Professional Header with Background */}
-        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', padding: '30px 16px', minHeight: '180px', display: 'flex', alignItems: 'center' }}>
-          <div style={{ maxWidth: '80rem', margin: '0 auto', width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            {/* Logo Section */}
-            <div>
-              <img src="/gate-city-logo.png" alt="Gate City Primary Care Center" style={{ height: '140px', width: 'auto' }} />
-            </div>
+        {/* Gold Banner with Mission Statement */}
+        <div style={{ backgroundColor: '#d4a82f', padding: '12px 16px', textAlign: 'center' }}>
+          <p style={{ color: '#ffffff', fontSize: '14px', fontWeight: 600, margin: 0, letterSpacing: '0.5px' }}>
+            DEDICATED TO DELIVERING COMPASSIONATE AND QUALITY CARE FOR ADOLESCENTS AND ADULTS IN OUR TRIAD COMMUNITY.
+          </p>
+        </div>
 
-            {/* Call to Action Section */}
-            <div style={{ textAlign: 'right', paddingRight: '40px' }}>
-              <p style={{ fontSize: '14px', color: '#1a1a1a', fontWeight: 600, margin: '0 0 8px 0', letterSpacing: '1px' }}>CALL FOR APPOINTMENT</p>
-              <a href="tel:336-579-2455" style={{ fontSize: '32px', fontWeight: 'bold', color: '#dc143c', textDecoration: 'none' }}>336-579-2455</a>
-            </div>
-          </div>
+        {/* Professional Header with Background - Logo and CTA already in background image */}
+        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', height: '180px' }}>
         </header>
 
         {children}
