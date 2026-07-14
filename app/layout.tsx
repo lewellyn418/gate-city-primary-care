@@ -38,12 +38,8 @@ export default function RootLayout({
         <header style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', padding: '20px 16px' }}>
           <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             {/* Logo Section */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <div style={{ fontSize: '32px' }}>🏥</div>
-              <div>
-                <h1 style={{ fontSize: '24px', fontWeight: 'bold', color: '#dc143c', margin: 0 }}>GATE CITY</h1>
-                <p style={{ fontSize: '12px', color: '#0052a3', margin: '4px 0 0 0', fontWeight: 600 }}>PRIMARY CARE CENTER</p>
-              </div>
+            <div>
+              <img src="/gate-city-logo.png" alt="Gate City Primary Care Center" style={{ height: '120px', width: 'auto' }} />
             </div>
 
             {/* Call to Action Section */}
