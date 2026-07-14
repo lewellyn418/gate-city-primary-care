@@ -19,7 +19,7 @@ export default function Services() {
               Home
             </Link>
             <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
-              About
+              Meet Our Staff
             </Link>
             <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
               Services
@@ -151,7 +151,7 @@ export default function Services() {
                   Home
                 </Link>
                 <Link href="/about" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
-                  About
+                  Meet Our Staff
                 </Link>
                 <Link href="/services" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   Services

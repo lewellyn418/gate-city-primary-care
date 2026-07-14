@@ -19,7 +19,7 @@ export default function Page() {
               Home
             </Link>
             <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
-              About
+              Meet Our Staff
             </Link>
             <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
               Services
@@ -278,7 +278,7 @@ export default function Page() {
                   Home
                 </Link>
                 <Link href="/about" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
-                  About
+                  Meet Our Staff
                 </Link>
                 <Link href="/services" style={{ display: 'block', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', cursor: 'pointer' }}>
                   Services
