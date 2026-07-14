@@ -5,26 +5,26 @@ export default function Services() {
   return (
     <div style={{ backgroundColor: '#ffffff' }}>
       {/* Navigation */}
-      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '1px solid #e2e8f0', boxShadow: '0 1px 3px rgba(0,0,0,0.1)' }}>
-        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '64px' }}>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 50, backgroundColor: '#ffffff', borderBottom: '2px solid #0052a3', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '70px' }}>
 
           
-          <div style={{ gap: '32px' }} className="hidden md:flex">
-            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+          <div style={{ display: 'flex', gap: '48px', alignItems: 'center' }} className="hidden md:flex">
+            <Link href="/" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
               Home
             </Link>
-            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+            <Link href="/about" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
               Meet Our Staff
             </Link>
-            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+            <Link href="/services" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
               Services
             </Link>
-            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 500, fontSize: '16px', cursor: 'pointer' }}>
+            <Link href="/contact" style={{ color: '#1a1a1a', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#0052a3'} onMouseLeave={(e) => e.currentTarget.style.color = '#1a1a1a'}>
               Contact
             </Link>
           </div>
 
-          <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '8px 16px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer' }}>
+          <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '10px 24px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '6px', textDecoration: 'none', fontWeight: 600, fontSize: '15px', cursor: 'pointer', transition: 'all 0.3s ease', boxShadow: '0 2px 6px rgba(0, 82, 163, 0.2)' }} onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#003d7a'; e.currentTarget.style.boxShadow = '0 4px 12px rgba(0, 82, 163, 0.3)'; }} onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#0052a3'; e.currentTarget.style.boxShadow = '0 2px 6px rgba(0, 82, 163, 0.2)'; }}>
             Patient Portal
           </a>
 
