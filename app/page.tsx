@@ -297,6 +297,7 @@ export default function Page() {
             <div>
               <h4 style={{ fontWeight: 'bold', marginBottom: '16px' }}>Hours</h4>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Mon - Fri: 9:00 AM - 6:00 PM</p>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '8px' }}>Closed for Lunch: 1:00 PM - 2:00 PM</p>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Sat - Sun: Closed</p>
             </div>
           </div>
