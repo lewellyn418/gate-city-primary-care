@@ -244,10 +244,10 @@ export default function Page() {
       <section style={{ padding: '64px 16px', backgroundImage: 'linear-gradient(to right, #0052a3, #0284c7)', textAlign: 'center' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-4xl">
-            Ready to Schedule Your Appointment?
+            Ready to Experience Quality Care?
           </h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
-            Contact us today to book your visit. We look forward to providing you with exceptional healthcare.
+            Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
           <div
