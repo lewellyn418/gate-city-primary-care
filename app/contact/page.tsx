@@ -201,15 +201,6 @@ export default function Contact() {
         <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
           <h2 style={{ fontSize: '40px', fontWeight: 'bold', color: '#ffffff', marginBottom: '16px' }} className="md:text-5xl">Ready to Get Started?</h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '48rem', margin: '0 auto 32px' }}>Schedule your appointment today or reach out with any questions. We&apos;re here to help you achieve optimal health and wellness.</p>
-          
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center' }} className="sm:flex-row sm:justify-center">
-            <a href="tel:(336) 579-2455" style={{ padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', display: 'inline-block' }}>
-              Call (336) 579-2455
-            </a>
-            <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ padding: '14px 32px', backgroundColor: 'rgba(255,255,255,0.2)', color: '#ffffff', border: '2px solid #ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer', display: 'inline-block' }}>
-              Access Patient Portal
-            </a>
-          </div>
         </div>
       </section>
 
