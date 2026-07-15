@@ -241,22 +241,19 @@ export default function Page() {
       </section>
 
       {/* CTA Section */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#0052a3', textAlign: 'center' }}>
+      <section style={{ padding: '80px 16px', backgroundColor: '#0052a3', textAlign: 'center' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-4xl">
+          <h2 style={{ fontSize: '40px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-5xl">
             Ready to Experience Quality Care?
           </h2>
-          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
+          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '48px', maxWidth: '48rem', margin: '0 auto 48px' }}>
             Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.
           </p>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
           <div
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'default' }}
+            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#17a2a2', borderRadius: '24px', fontWeight: 600, fontSize: '16px', cursor: 'default' }}
           >
             <Phone style={{ width: '20px', height: '20px' }} />
             (336) 579-2455
-          </div>
-
           </div>
         </div>
       </section>
