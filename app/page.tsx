@@ -250,12 +250,12 @@ export default function Page() {
             Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
-          <a href="tel:(336) 579-2455"
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'pointer', textDecoration: 'none' }}
+          <div
+            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'default' }}
           >
             <Phone style={{ width: '20px', height: '20px' }} />
             (336) 579-2455
-          </a>
+          </div>
 
           </div>
         </div>
