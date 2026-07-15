@@ -81,21 +81,21 @@ export default function Page() {
         <div style={{ maxWidth: '80rem', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px' }}>
           <div style={{ textAlign: 'center' }}>
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
-              <Award style={{ width: '48px', height: '48px', color: '#0052a3' }} />
+              <Award style={{ width: '48px', height: '48px', color: '#17a2a2' }} />
             </div>
             <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>15+</h3>
             <p style={{ color: '#4a5568' }}>Years of Experience</p>
           </div>
           <div style={{ textAlign: 'center' }}>
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
-              <Users style={{ width: '48px', height: '48px', color: '#0052a3' }} />
+              <Users style={{ width: '48px', height: '48px', color: '#17a2a2' }} />
             </div>
             <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>5000+</h3>
             <p style={{ color: '#4a5568' }}>Patients Served</p>
           </div>
           <div style={{ textAlign: 'center' }}>
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
-              <Heart style={{ width: '48px', height: '48px', color: '#0052a3' }} />
+              <Heart style={{ width: '48px', height: '48px', color: '#17a2a2' }} />
             </div>
             <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>100%</h3>
             <p style={{ color: '#4a5568' }}>Patient Satisfaction</p>
@@ -130,7 +130,7 @@ export default function Page() {
                   { icon: '✓', text: 'Extended appointment times' }
                 ].map((item) => (
                   <li key={item.text} style={{ display: 'flex', alignItems: 'flex-start', gap: '16px', marginBottom: '16px' }}>
-                    <div style={{ width: '28px', height: '28px', backgroundColor: '#0052a3', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ffffff', fontWeight: 'bold', fontSize: '16px', flexShrink: 0 }}>
+                    <div style={{ width: '28px', height: '28px', backgroundColor: '#17a2a2', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ffffff', fontWeight: 'bold', fontSize: '16px', flexShrink: 0 }}>
                       {item.icon}
                     </div>
                     <span style={{ color: '#333333', fontSize: '16px', fontWeight: 500, paddingTop: '4px' }}>{item.text}</span>
@@ -171,7 +171,7 @@ export default function Page() {
             ))}
           </div>
           <div style={{ textAlign: 'center', marginTop: '48px' }}>
-            <Link href="/services" style={{ display: 'inline-block', padding: '12px 32px', backgroundColor: '#0052a3', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
+            <Link href="/services" style={{ display: 'inline-block', padding: '12px 32px', backgroundColor: '#17a2a2', color: '#ffffff', borderRadius: '8px', textDecoration: 'none', fontWeight: 600 }}>
               View All Services
             </Link>
           </div>
@@ -212,20 +212,20 @@ export default function Page() {
           <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '24px', marginBottom: '32px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0', marginBottom: '20px' }}>
               <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Monday - Friday</p>
-              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>9:00 AM - 6:00 PM</p>
+              <p style={{ fontWeight: 500, color: '#17a2a2', fontSize: '16px' }}>9:00 AM - 6:00 PM</p>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0', marginBottom: '20px' }}>
               <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Closed for Lunch</p>
-              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>1:00 PM - 2:00 PM</p>
+              <p style={{ fontWeight: 500, color: '#17a2a2', fontSize: '16px' }}>1:00 PM - 2:00 PM</p>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <p style={{ fontWeight: 600, color: '#1a1a1a', fontSize: '16px' }}>Saturday - Sunday</p>
-              <p style={{ fontWeight: 500, color: '#0052a3', fontSize: '16px' }}>Closed</p>
+              <p style={{ fontWeight: 500, color: '#17a2a2', fontSize: '16px' }}>Closed</p>
             </div>
           </div>
 
           {/* Location Card */}
-          <div style={{ backgroundColor: '#0052a3', borderRadius: '12px', padding: '32px', color: '#ffffff' }}>
+          <div style={{ backgroundColor: '#17a2a2', borderRadius: '12px', padding: '32px', color: '#ffffff' }}>
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '16px' }}>
               <MapPin style={{ width: '24px', height: '24px', flexShrink: 0 }} />
               <h3 style={{ fontSize: '20px', fontWeight: 'bold', margin: 0 }}>Location</h3>
@@ -241,7 +241,7 @@ export default function Page() {
       </section>
 
       {/* CTA Section */}
-      <section style={{ padding: '64px 16px', backgroundImage: 'linear-gradient(to right, #0052a3, #0284c7)', textAlign: 'center' }}>
+      <section style={{ padding: '64px 16px', backgroundColor: '#0052a3', textAlign: 'center' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-4xl">
             Ready to Experience Quality Care?
@@ -250,12 +250,12 @@ export default function Page() {
             Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', justifyContent: 'center' }} className="sm:flex-row">
-          <div
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, cursor: 'default' }}
+          <a href="tel:(336) 579-2455"
+            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', fontWeight: 600, fontSize: '16px', cursor: 'pointer', textDecoration: 'none' }}
           >
             <Phone style={{ width: '20px', height: '20px' }} />
             (336) 579-2455
-          </div>
+          </a>
 
           </div>
         </div>
@@ -267,7 +267,7 @@ export default function Page() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px', marginBottom: '32px' }}>
             <div>
               <h4 style={{ fontWeight: 'bold', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <Heart style={{ width: '20px', height: '20px', color: '#0052a3' }} />
+                <Heart style={{ width: '20px', height: '20px', color: '#17a2a2' }} />
                 Gate City Primary Care
               </h4>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px' }}>Quality healthcare for the Triad community.</p>

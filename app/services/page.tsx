@@ -107,7 +107,7 @@ export default function Services() {
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                     {service.items.map((item, i) => (
                       <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '10px', color: '#4a5568', fontSize: '14px' }}>
-                        <div style={{ width: '6px', height: '6px', backgroundColor: '#0052a3', borderRadius: '50%', marginTop: '6px', flexShrink: 0 }}></div>
+                        <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '6px', flexShrink: 0 }}></div>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -146,7 +146,7 @@ export default function Services() {
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }}>Ready to Experience Quality Care?</h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.</p>
           
-          <a href="tel:(336) 579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
+          <a href="tel:(336) 579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#17a2a2', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
             <Phone style={{ width: '20px', height: '20px' }} />
             (336) 579-2455
           </a>

@@ -120,7 +120,7 @@ export default function Contact() {
                 {/* Phone */}
                 <div style={{ display: 'flex', gap: '16px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
-                    <Phone style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                    <Phone style={{ width: '24px', height: '24px', color: '#17a2a2' }} />
                   </div>
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Phone</h3>
@@ -131,7 +131,7 @@ export default function Contact() {
                 {/* Email */}
                 <div style={{ display: 'flex', gap: '16px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
-                    <Mail style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                    <Mail style={{ width: '24px', height: '24px', color: '#17a2a2' }} />
                   </div>
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '4px' }}>Email</h3>
@@ -142,7 +142,7 @@ export default function Contact() {
                 {/* Location */}
                 <div style={{ display: 'flex', gap: '16px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
-                    <MapPin style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                    <MapPin style={{ width: '24px', height: '24px', color: '#17a2a2' }} />
                   </div>
                   <div style={{ width: '100%' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Location</h3>
@@ -159,7 +159,7 @@ export default function Contact() {
                 {/* Hours */}
                 <div style={{ display: 'flex', gap: '16px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px', backgroundColor: '#f0f4f9', borderRadius: '8px', flexShrink: 0 }}>
-                    <Clock style={{ width: '24px', height: '24px', color: '#0052a3' }} />
+                    <Clock style={{ width: '24px', height: '24px', color: '#17a2a2' }} />
                   </div>
                   <div>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Hours</h3>
@@ -186,7 +186,7 @@ export default function Contact() {
                   { title: 'Modern Facilities', description: 'State-of-the-art equipment and comfortable environment for your peace of mind.' },
                 ].map((item) => (
                   <div key={item.title} style={{ padding: '16px', backgroundColor: '#f0f4f9', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                    <h3 style={{ fontSize: '16px', fontWeight: 'bold', color: '#0052a3', marginBottom: '8px', margin: '0 0 8px 0' }}>{item.title}</h3>
+                    <h3 style={{ fontSize: '16px', fontWeight: 'bold', color: '#17a2a2', marginBottom: '8px', margin: '0 0 8px 0' }}>{item.title}</h3>
                     <p style={{ color: '#4a5568', fontSize: '14px', margin: 0 }}>{item.description}</p>
                   </div>
                 ))}
@@ -202,7 +202,7 @@ export default function Contact() {
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }}>Ready to Experience Quality Care?</h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.</p>
           
-          <a href="tel:(336) 579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#0052a3', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
+          <a href="tel:(336) 579-2455" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px 32px', backgroundColor: '#ffffff', color: '#17a2a2', borderRadius: '8px', textDecoration: 'none', fontWeight: 600, fontSize: '16px', cursor: 'pointer' }}>
             <Phone style={{ width: '20px', height: '20px' }} />
             (336) 579-2455
           </a>
