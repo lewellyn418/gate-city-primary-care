@@ -241,7 +241,7 @@ export default function Page() {
       </section>
 
       {/* CTA Section */}
-      <section style={{ padding: '80px 16px', backgroundColor: '#d6193a', textAlign: 'center' }}>
+      <section style={{ padding: '80px 16px', backgroundColor: '#cfa235', textAlign: 'center' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <h2 style={{ fontSize: '40px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }} className="md:text-5xl">
             Ready to Experience Quality Care?

@@ -197,7 +197,7 @@ export default function Contact() {
       </section>
 
       {/* CTA Section */}
-      <section style={{ padding: '64px 16px', backgroundColor: '#0052a3' }}>
+      <section style={{ padding: '64px 16px', backgroundColor: '#cfa235' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
           <h2 style={{ fontSize: '36px', fontWeight: 'bold', color: '#ffffff', marginBottom: '24px' }}>Ready to Experience Quality Care?</h2>
           <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.9)', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>Schedule your appointment today and discover the difference that attentive, compassionate primary care can make.</p>
