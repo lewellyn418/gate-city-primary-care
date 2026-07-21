@@ -136,6 +136,15 @@ export default function Services() {
                 <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>We&apos;re offering telehealth appointments for your convenience. HIPAA compliant video conferencing between you and Dr. Bakare, that can be done from the comfort of your home or workplace.</p>
               </div>
             </div>
+
+            {/* Aesthetics Skincare Card */}
+            <div style={{ backgroundColor: '#ffffff', borderRadius: '12px', overflow: 'hidden', border: '1px solid #e2e8f0', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
+              <img src="/aesthetics-skincare-service.png" alt="Aesthetics Skincare" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
+              <div style={{ padding: '28px' }}>
+                <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Aesthetics Skincare</h3>
+                <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>Rejuvenate your skin with our professional aesthetic skincare treatments. We offer personalized facial treatments and premium skincare solutions to enhance your natural beauty and promote healthy, glowing skin.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
