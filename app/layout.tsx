@@ -34,8 +34,13 @@ export default function RootLayout({
           </p>
         </div>
 
-        {/* Professional Header with Background - Logo and CTA already in background image */}
-        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', height: '180px' }}>
+        {/* Professional Header Banner - the complete banner stays visible at every screen size */}
+        <header style={{ width: '100%', overflow: 'hidden', backgroundColor: '#ffffff' }}>
+          <img
+            src="/header-background.png"
+            alt="Gate City Primary Care Center with appointment information"
+            style={{ display: 'block', width: '100%', height: 'auto' }}
+          />
         </header>
 
         {children}
