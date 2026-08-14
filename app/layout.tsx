@@ -35,16 +35,7 @@ export default function RootLayout({
         </div>
 
         {/* Professional Header with Background - Logo and CTA already in background image */}
-        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', height: '180px' }} className="hidden md:block">
-        </header>
-
-        {/* Mobile Header: keeps the full brand and appointment details visible */}
-        <header style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px', padding: '16px', backgroundColor: '#ffffff', borderBottom: '1px solid #e5e7eb', textAlign: 'center' }} className="md:hidden">
-          <img src="/gate-city-logo.png" alt="Gate City Primary Care Center" style={{ width: 'min(100%, 280px)', height: 'auto' }} />
-          <div>
-            <p style={{ margin: 0, color: '#1a1a1a', fontSize: '12px', fontWeight: 600, letterSpacing: '0.5px' }}>CALL FOR APPOINTMENT</p>
-            <p style={{ margin: '2px 0 0', color: '#d6193a', fontSize: '24px', lineHeight: 1.2 }}>336-579-2455</p>
-          </div>
+        <header style={{ backgroundImage: 'url(/header-background.png)', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', height: '180px' }}>
         </header>
 
         {children}
