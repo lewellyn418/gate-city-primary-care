@@ -34,25 +34,13 @@ export default function RootLayout({
           </p>
         </div>
 
-        {/* Professional Header Banner */}
-        <header style={{ width: '100%', backgroundColor: '#ffffff', overflow: 'hidden' }}>
+        {/* Professional Header Banner - the complete banner stays visible at every screen size */}
+        <header style={{ width: '100%', overflow: 'hidden', backgroundColor: '#ffffff' }}>
           <img
             src="/header-background.png"
             alt="Gate City Primary Care Center with appointment information"
             style={{ display: 'block', width: '100%', height: 'auto' }}
-            className="hidden md:block"
           />
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', padding: '14px 16px', minHeight: '112px' }} className="md:hidden">
-            <img
-              src="/gate-city-logo.png"
-              alt="Gate City Primary Care Center"
-              style={{ width: '58%', maxWidth: '240px', height: 'auto' }}
-            />
-            <div style={{ flex: '0 1 auto', textAlign: 'right', minWidth: 0 }}>
-              <p style={{ margin: 0, color: '#1a1a1a', fontSize: 'clamp(9px, 2.8vw, 13px)', fontWeight: 600, whiteSpace: 'nowrap' }}>CALL FOR APPOINTMENT</p>
-              <p style={{ margin: '4px 0 0', color: '#d6193a', fontSize: 'clamp(17px, 5vw, 26px)', lineHeight: 1.1, whiteSpace: 'nowrap' }}>336-579-2455</p>
-            </div>
-          </div>
         </header>
 
         {children}
