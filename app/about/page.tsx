@@ -32,7 +32,7 @@ export default function About() {
         </div>
 
         {/* Mobile Navigation Links */}
-        <div style={{ gap: '16px', padding: '12px 16px', borderTop: '1px solid rgba(255,255,255,0.2)', backgroundColor: '#17a2a2' }} className="flex md:hidden">
+        <div style={{ gap: '8px', padding: '12px 16px', borderTop: '1px solid rgba(255,255,255,0.2)', backgroundColor: '#17a2a2', flexWrap: 'wrap' }} className="flex md:hidden">
           <Link href="/" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Home
           </Link>
@@ -45,6 +45,9 @@ export default function About() {
           <Link href="/contact" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Contact
           </Link>
+          <a href="https://16063.portal.athenahealth.com/" target="_blank" rel="noopener noreferrer" style={{ color: '#17a2a2', backgroundColor: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '14px', padding: '8px 12px', borderRadius: '6px', flex: '1 1 100%', textAlign: 'center' }}>
+            Patient Portal
+          </a>
         </div>
       </nav>
 
