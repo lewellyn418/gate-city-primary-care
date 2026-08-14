@@ -16,7 +16,7 @@ export default function About() {
               Home
             </Link>
             <Link href="/about" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '18px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
-              Meet Our Staff
+              Providers
             </Link>
             <Link href="/services" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '18px', cursor: 'pointer', transition: 'color 0.3s ease' }} onMouseEnter={(e) => e.currentTarget.style.color = '#e0f7f6'} onMouseLeave={(e) => e.currentTarget.style.color = '#ffffff'}>
               Services
@@ -37,7 +37,7 @@ export default function About() {
             Home
           </Link>
           <Link href="/about" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
-            Meet Our Staff
+            Providers
           </Link>
           <Link href="/services" style={{ color: '#ffffff', textDecoration: 'none', fontWeight: 500, fontSize: '14px', cursor: 'pointer', flex: 1, textAlign: 'center' }}>
             Services
@@ -51,7 +51,7 @@ export default function About() {
       {/* Hero */}
       <section style={{ padding: '32px 16px 24px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '0px' }}>Meet Our Staff</h1>
+          <h1 style={{ fontSize: '36px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '0px' }}>Providers</h1>
         </div>
       </section>
 
@@ -177,7 +177,7 @@ export default function About() {
                   Home
                 </Link>
                 <Link href="/about" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
-                  Meet Our Staff
+                  Providers
                 </Link>
                 <Link href="/services" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', fontSize: '14px' }}>
                   Services
