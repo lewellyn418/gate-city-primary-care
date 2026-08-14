@@ -39,8 +39,7 @@ export default function RootLayout({
           <img
             src="/header-background.png"
             alt="Gate City Primary Care Center with appointment information"
-            style={{ display: 'block', width: '100%' }}
-            className="h-[100px] object-cover object-center md:h-auto md:object-contain"
+            style={{ display: 'block', width: '100%', height: 'auto' }}
           />
         </header>
 
