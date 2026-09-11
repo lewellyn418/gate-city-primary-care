@@ -127,6 +127,22 @@ export default function About() {
         </div>
       </section>
 
+      {/* Additional Provider */}
+      <section style={{ padding: '48px 16px 80px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gap: '32px', alignItems: 'center' }} className="grid-cols-1 md:grid-cols-2 md:gap-[60px]">
+            <div>
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/emerald%20website-IWvQ7BxesaucBkAqt5a8XSN7SLkOVz.png" alt="Gate City Primary Care and Aesthetics provider" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
+            </div>
+            <div>
+              <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Our Provider</h2>
+              <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '20px', letterSpacing: '0.5px' }}>Primary Care and Aesthetics</p>
+              <p style={{ color: '#4a5568', lineHeight: '1.8', fontSize: '16px', margin: 0 }}>Our provider is dedicated to compassionate primary care, preventative wellness, and personalized aesthetics services for every patient.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Our Philosophy */}
       <section style={{ padding: '64px 16px', backgroundColor: '#f0f4f9', borderTop: '1px solid #e2e8f0', borderBottom: '1px solid #e2e8f0' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
