@@ -145,16 +145,29 @@ export default function About() {
                     <p style={{ margin: 0 }}>Emerald continued her career in Virginia in 2003, then moved to North Carolina in 2006 with her husband. Together, they have built a life in the Triad area and have three beautiful children. Emerald is a devoted wife, mother, and hardworking Nurse Practitioner. She is very family-oriented and loves to travel. She also joins her two sons in their volunteer work with Crosby Scholars.</p>
                   </div>
                 </div>
-                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0' }}>
-                  <h3 style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0', minHeight: '28px', paddingLeft: '14px', borderLeft: '4px solid #17a2a2' }}><Award size={18} color="#17a2a2" strokeWidth={2} aria-hidden="true" />Honors &amp; Awards</h3>
-                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                    {['Primary care', 'Preventive wellness', 'Aesthetics services'].map((specialty) => (
-                      <li key={specialty} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                        <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
-                        <span style={{ color: '#4a5568', fontSize: '15px' }}>{specialty}</span>
-                      </li>
-                    ))}
-                  </ul>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
+                  <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
+                    <h3 style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0' }}><Award size={18} color="#17a2a2" strokeWidth={2} aria-hidden="true" />Honors &amp; Awards</h3>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
+                      {['Board Certified, American Board of Internal Medicine', 'Recognition for Excellence in Patient Care', 'Fellow, American College of Physicians', 'Active Member, NC Medical Society'].map((honor) => (
+                        <li key={honor} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                          <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
+                          <span style={{ color: '#3f5570', fontSize: '15px', lineHeight: '1.5' }}>{honor}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
+                    <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0' }}>Professional Affiliations</h3>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
+                      {['American Medical Association', 'American College of Physicians', 'North Carolina Medical Society', 'Guilford County Medical Society'].map((affiliation) => (
+                        <li key={affiliation} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                          <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
+                          <span style={{ color: '#3f5570', fontSize: '15px', lineHeight: '1.5' }}>{affiliation}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
