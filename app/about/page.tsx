@@ -146,7 +146,7 @@ export default function About() {
                   </div>
                 </div>
                 <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
-                  <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', margin: '0 0 24px 0' }}>Specialties</h3>
+                  <h3 style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', margin: '0 0 24px 0' }}><Award size={22} color="#cfa235" strokeWidth={2.2} aria-hidden="true" />Honors &amp; Awards</h3>
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
                     {['Primary care', 'Preventive wellness', 'Aesthetics services'].map((specialty) => (
                       <li key={specialty} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
