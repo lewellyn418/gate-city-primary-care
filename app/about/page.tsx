@@ -131,8 +131,8 @@ export default function About() {
       <section style={{ padding: '48px 16px 80px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <div style={{ display: 'grid', gap: '32px', alignItems: 'start' }} className="grid-cols-1 md:grid-cols-[300px_1fr] md:gap-[60px]">
-            <div style={{ aspectRatio: '620 / 735', width: '100%', overflow: 'hidden', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)' }}>
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/emerald%20website-IWvQ7BxesaucBkAqt5a8XSN7SLkOVz.png" alt="Gate City Primary Care and Aesthetics provider" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }} />
+            <div>
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/emerald%20website-IWvQ7BxesaucBkAqt5a8XSN7SLkOVz.png" alt="Gate City Primary Care and Aesthetics provider" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
             </div>
             <div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
