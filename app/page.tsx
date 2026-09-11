@@ -86,7 +86,7 @@ export default function Page() {
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '16px' }}>
               <Award style={{ width: '48px', height: '48px', color: '#17a2a2' }} />
             </div>
-            <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>15+</h3>
+            <h3 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>30+</h3>
             <p style={{ color: '#4a5568' }}>Years of Experience</p>
           </div>
           <div style={{ textAlign: 'center' }}>

@@ -181,7 +181,7 @@ export default function Contact() {
               
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 {[
-                  { title: 'Expert Care', description: 'Board-certified physician with 15+ years of experience providing quality healthcare.' },
+                  { title: 'Expert Care', description: 'Board-certified physician with 30+ years of experience providing quality healthcare.' },
                   { title: 'Patient-Focused', description: 'We prioritize building long-term relationships with our patients and their families.' },
                   { title: 'Comprehensive Services', description: 'From preventive care to acute care services, we handle all your primary care needs.' },
                   { title: 'Convenient Hours', description: 'Extended appointment times and flexible scheduling to fit your busy lifestyle.' },

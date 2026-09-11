@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Gate City Primary Care Center | Quality Healthcare in Greensboro, NC',
-  description: 'Compassionate and quality primary care for adolescents and adults in the Greensboro, NC triad community. Board-certified physician with 15+ years experience.',
+  description: 'Compassionate and quality primary care for adolescents and adults in the Greensboro, NC triad community. Board-certified physician with 30+ years experience.',
   generator: 'v0.app',
 }
 
