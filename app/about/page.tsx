@@ -130,14 +130,31 @@ export default function About() {
       {/* Additional Provider */}
       <section style={{ padding: '48px 16px 80px 16px', backgroundColor: '#ffffff' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gap: '32px', alignItems: 'center' }} className="grid-cols-1 md:grid-cols-2 md:gap-[60px]">
+          <div style={{ display: 'grid', gap: '32px', alignItems: 'start' }} className="grid-cols-1 md:grid-cols-[300px_1fr] md:gap-[60px]">
             <div>
               <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/emerald%20website-IWvQ7BxesaucBkAqt5a8XSN7SLkOVz.png" alt="Gate City Primary Care and Aesthetics provider" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
             </div>
             <div>
-              <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Our Provider</h2>
-              <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '20px', letterSpacing: '0.5px' }}>Primary Care and Aesthetics</p>
-              <p style={{ color: '#4a5568', lineHeight: '1.8', fontSize: '16px', margin: 0 }}>Our provider is dedicated to compassionate primary care, preventative wellness, and personalized aesthetics services for every patient.</p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
+                <div>
+                  <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Our Provider</h2>
+                  <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '28px', letterSpacing: '0.5px' }}>Primary Care and Aesthetics</p>
+                  <div style={{ color: '#4a5568', lineHeight: '1.8', display: 'flex', flexDirection: 'column', gap: '18px', fontSize: '16px' }}>
+                    <p style={{ margin: 0 }}>Our provider is dedicated to compassionate primary care, preventative wellness, and personalized aesthetics services for every patient.</p>
+                  </div>
+                </div>
+                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
+                  <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', margin: '0 0 24px 0' }}>Specialties</h3>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
+                    {['Primary care', 'Preventive wellness', 'Aesthetics services'].map((specialty) => (
+                      <li key={specialty} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                        <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
+                        <span style={{ color: '#4a5568', fontSize: '15px' }}>{specialty}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>
