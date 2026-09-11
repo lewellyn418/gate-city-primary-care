@@ -145,8 +145,8 @@ export default function About() {
                     <p style={{ margin: 0 }}>Emerald continued her career in Virginia in 2003, then moved to North Carolina in 2006 with her husband. Together, they have built a life in the Triad area and have three beautiful children. Emerald is a devoted wife, mother, and hardworking Nurse Practitioner. She is very family-oriented and loves to travel. She also joins her two sons in their volunteer work with Crosby Scholars.</p>
                   </div>
                 </div>
-                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
-                  <h3 style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', margin: '0 0 24px 0' }}><Award size={22} color="#cfa235" strokeWidth={2.2} aria-hidden="true" />Honors &amp; Awards</h3>
+                <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0' }}>
+                  <h3 style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0', minHeight: '28px', paddingLeft: '14px', borderLeft: '4px solid #17a2a2' }}><Award size={18} color="#17a2a2" strokeWidth={2} aria-hidden="true" />Honors &amp; Awards</h3>
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
                     {['Primary care', 'Preventive wellness', 'Aesthetics services'].map((specialty) => (
                       <li key={specialty} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
