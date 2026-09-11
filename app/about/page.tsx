@@ -148,14 +148,7 @@ export default function About() {
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
                   <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
                     <h3 style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0' }}><Award size={18} color="#17a2a2" strokeWidth={2} aria-hidden="true" />Honors &amp; Awards</h3>
-                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                      {['Board Certified, American Board of Internal Medicine', 'Recognition for Excellence in Patient Care', 'Fellow, American College of Physicians', 'Active Member, NC Medical Society'].map((honor) => (
-                        <li key={honor} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                          <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
-                          <span style={{ color: '#3f5570', fontSize: '15px', lineHeight: '1.5' }}>{honor}</span>
-                        </li>
-                      ))}
-                    </ul>
+
                   </div>
                   <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0' }}>Professional Affiliations</h3>
