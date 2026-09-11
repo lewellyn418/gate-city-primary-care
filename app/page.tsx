@@ -65,7 +65,7 @@ export default function Page() {
               Quality Primary Care You Can Trust
             </h1>
             <p style={{ fontSize: '18px', color: '#4a5568', marginBottom: '32px', lineHeight: 1.6 }}>
-              Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 15 years of medical experience and genuine care.
+              Dedicated to delivering compassionate and quality care for adolescents and adults in our Greensboro, NC community. Dr. M.B. Bakare brings over 30 years of medical experience and genuine care.
             </p>
 
           </div>
