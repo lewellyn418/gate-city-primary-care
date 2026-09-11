@@ -159,14 +159,7 @@ export default function About() {
                   </div>
                   <div style={{ backgroundColor: '#f8fafb', borderRadius: '12px', padding: '36px', border: '1px solid #e2e8f0', borderLeft: '4px solid #17a2a2' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#111827', margin: '0 0 24px 0' }}>Professional Affiliations</h3>
-                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                      {['American Medical Association', 'American College of Physicians', 'North Carolina Medical Society', 'Guilford County Medical Society'].map((affiliation) => (
-                        <li key={affiliation} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                          <div style={{ width: '6px', height: '6px', backgroundColor: '#17a2a2', borderRadius: '50%', marginTop: '7px', flexShrink: 0 }}></div>
-                          <span style={{ color: '#3f5570', fontSize: '15px', lineHeight: '1.5' }}>{affiliation}</span>
-                        </li>
-                      ))}
-                    </ul>
+
                   </div>
                 </div>
               </div>
