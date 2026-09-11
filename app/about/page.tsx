@@ -73,7 +73,7 @@ export default function About() {
                 {/* Doctor Info */}
                 <div>
                   <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Dr. M.B. Bakare</h2>
-                  <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '28px', letterSpacing: '0.5px' }}>MD, FACP, FHM, FCFP (SA)</p>
+                  <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '28px', letterSpacing: '0.5px' }}>MD, FACP, FHM, FCFP (SA), DABOM (Obesity Medicine)</p>
                   
                   <div style={{ color: '#4a5568', lineHeight: '1.8', display: 'flex', flexDirection: 'column', gap: '18px', fontSize: '16px' }}>
                     <p style={{ margin: 0 }}>Dr. M.B. Bakare is a board-certified internal medicine physician with over 30 years of clinical experience. He grew up in Nigeria and developed an early interest in medicine, influenced by his mother who is a retired registered nurse.</p>
