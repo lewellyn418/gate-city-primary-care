@@ -137,7 +137,7 @@ export default function About() {
             <div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
                 <div>
-                  <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Our Provider</h2>
+                  <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '8px' }}>Emerald Picarra</h2>
                   <p style={{ fontSize: '16px', fontWeight: 700, color: '#17a2a2', marginBottom: '28px', letterSpacing: '0.5px' }}>Primary Care and Aesthetics</p>
                   <div style={{ color: '#4a5568', lineHeight: '1.8', display: 'flex', flexDirection: 'column', gap: '18px', fontSize: '16px' }}>
                     <p style={{ margin: 0 }}>Our provider is dedicated to compassionate primary care, preventative wellness, and personalized aesthetics services for every patient.</p>
