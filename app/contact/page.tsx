@@ -150,7 +150,8 @@ export default function Contact() {
                   <div style={{ width: '100%' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Location</h3>
                     <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '8px' }}>Wendover Office Center</p>
-                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '16px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
+                    <p style={{ color: '#4a5568', fontSize: '16px', marginBottom: '8px' }}>3411 W. Wendover Avenue Suite D<br/>Greensboro, NC 27407</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=3411+W.+Wendover+Avenue+Suite+D%2C+Greensboro%2C+NC+27407" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', color: '#17a2a2', fontSize: '15px', fontWeight: 600, textDecoration: 'none', marginBottom: '16px' }}>Click Here for Directions →</a>
                     <img
                       src="/location-map.jpg"
                       alt="Gate City Primary Care Center Center Location Map"
