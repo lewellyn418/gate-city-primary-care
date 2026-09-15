@@ -196,18 +196,13 @@ export default function Page() {
               { name: 'Cigna', logo: '/logos/cigna.png' },
               { name: 'Medicare', logo: '/logos/medicare.png' },
               { name: 'Medicaid', logo: '/logos/medicaid.png' },
+              { name: 'Claritev MultiPlan', logo: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/claritev-multiplan-logo-1sDRll2HCOteDzOsmnVjG5hFVK8p9r.webp' },
             ].map((insurance) => (
               <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="p-4 sm:p-4 md:p-8 min-h-[160px] sm:min-h-[160px] md:min-h-[220px]">
                 <img src={insurance.logo} alt={insurance.name} style={{ objectFit: 'contain' }} className="h-[70px] mb-2 sm:h-[60px] sm:mb-2 md:h-[110px] md:mb-4" />
                 <p style={{ fontWeight: 600, color: '#1a1a1a' }} className="text-xs sm:text-xs md:text-lg leading-tight">{insurance.name}</p>
               </div>
             ))}
-          </div>
-          <div style={{ display: 'flex', justifyContent: 'center', marginTop: '24px' }}>
-            <div style={{ width: 'min(100%, 280px)', minHeight: '160px', padding: '24px', backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/claritev-multiplan-logo-1sDRll2HCOteDzOsmnVjG5hFVK8p9r.webp" alt="Claritev MultiPlan" style={{ width: '180px', height: '90px', objectFit: 'contain', marginBottom: '12px' }} />
-              <p style={{ fontWeight: 600, color: '#1a1a1a', margin: 0 }}>Claritev MultiPlan</p>
-            </div>
           </div>
         </div>
       </section>
