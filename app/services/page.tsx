@@ -87,7 +87,7 @@ export default function Services() {
                 title: 'Chronic Disease Management',
                 description: 'Ongoing care for long-term health conditions.',
                 items: ['Diabetes management', 'Hypertension control', 'Heart disease care', 'Other conditions'],
-                image: '/service-chronic-disease.png'
+                image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/a6dab496-0cdc-4102-b140-17d1e30ce73a-l9f3gdJrhYbFckSkicqfPzHqZ1OSFb.png'
               },
               {
                 title: 'Patient Education',
