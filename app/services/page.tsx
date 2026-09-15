@@ -75,7 +75,7 @@ export default function Services() {
                 title: 'Acute Care',
                 description: 'Treatment for sudden illnesses and injuries.',
                 items: ['Illness diagnosis and treatment', 'Minor injury care', 'Diagnostic testing', 'Urgent appointments'],
-                image: '/service-acute-care.png'
+                image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/96d53fad-e090-41eb-93aa-c979bf13e3eb-gaRjnSPKCnuxkrAWFmQBaSnCvOROKs.png'
               },
               {
                 title: 'Preventive Care',
