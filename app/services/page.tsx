@@ -127,7 +127,7 @@ export default function Services() {
               <img src="/dot-exam-service.png" alt="D.O.T. Annual Exams" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
               <div style={{ padding: '28px' }}>
                 <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>D.O.T. Annual Exams</h3>
-                <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>Get Your DOT Examination & Keep On Truckin'! Starting at $99.99.</p>
+                <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>Get Your DOT Examination & Keep On Truckin'! Starting at $180.</p>
               </div>
             </div>
 
