@@ -188,7 +188,7 @@ export default function Page() {
           <p style={{ textAlign: 'center', color: '#4a5568', marginBottom: '32px', maxWidth: '42rem', margin: '0 auto 32px' }}>
             We are in-network with most major insurance providers. If you do not see your insurance listed below, please don&apos;t hesitate to contact our office.
           </p>
-          <div style={{ display: 'grid', gap: '12px' }} className="grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-6 md:gap-6">
+          <div style={{ display: 'grid', gap: '16px', gridTemplateColumns: 'repeat(7, minmax(0, 1fr))' }} className="grid-cols-2 sm:grid-cols-3 md:grid-cols-7">
             {[
               { name: 'Blue Cross Blue Shield', logo: '/logos/blue-cross.png' },
               { name: 'United Healthcare', logo: '/logos/united-healthcare.png' },
@@ -198,8 +198,8 @@ export default function Page() {
               { name: 'Medicaid', logo: '/logos/medicaid.png' },
               { name: 'Claritev MultiPlan', logo: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/claritev-multiplan-logo-1sDRll2HCOteDzOsmnVjG5hFVK8p9r.webp' },
             ].map((insurance) => (
-              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="p-4 sm:p-4 md:p-8 min-h-[160px] sm:min-h-[160px] md:min-h-[220px]">
-                <img src={insurance.logo} alt={insurance.name} style={{ objectFit: 'contain' }} className="h-[70px] mb-2 sm:h-[60px] sm:mb-2 md:h-[110px] md:mb-4" />
+              <div key={insurance.name} style={{ backgroundColor: '#ffffff', borderRadius: '10px', textAlign: 'center', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }} className="min-h-[180px] p-3 sm:p-4 md:min-h-[220px] md:p-5">
+                <img src={insurance.logo} alt={insurance.name} style={{ objectFit: 'contain' }} className="mb-2 h-[70px] w-full sm:h-[72px] md:mb-4 md:h-[100px]" />
                 <p style={{ fontWeight: 600, color: '#1a1a1a' }} className="text-xs sm:text-xs md:text-lg leading-tight">{insurance.name}</p>
               </div>
             ))}
