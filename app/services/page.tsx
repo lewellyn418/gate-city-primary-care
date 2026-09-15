@@ -133,7 +133,7 @@ export default function Services() {
 
             {/* Telehealth Appointments Card */}
             <div style={{ backgroundColor: '#ffffff', borderRadius: '12px', overflow: 'hidden', border: '1px solid #e2e8f0', boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
-              <img src="/telehealth-service.png" alt="Telehealth appointments" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7de2c225-56f4-4e7f-88d9-da7e19a69492-3CQJSzYejoVFzNDpRQONGx2U1pPXDp.png" alt="Telehealth appointments" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
               <div style={{ padding: '28px' }}>
                 <h3 style={{ fontSize: '20px', fontWeight: 'bold', color: '#1a1a1a', marginBottom: '12px' }}>Telehealth Appointments</h3>
                 <p style={{ color: '#4a5568', marginBottom: '24px', lineHeight: 1.6 }}>We&apos;re offering telehealth appointments for your convenience. HIPAA compliant video conferencing between you and Dr. Bakare, that can be done from the comfort of your home or workplace.</p>
