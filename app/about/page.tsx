@@ -249,7 +249,7 @@ export default function About() {
         {/* Copyright */}
         <div style={{ maxWidth: '80rem', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', margin: 0 }}>
-            &copy; 2024 Gate City Primary Care Center Center. All rights reserved.
+            &copy; 2026 Gate City Primary Care Center Center. All rights reserved.
           </p>
         </div>
       </footer>

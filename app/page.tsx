@@ -307,7 +307,7 @@ export default function Page() {
           </div>
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '32px' }}>
             <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', textAlign: 'center' }}>
-              &copy; 2024 Gate City Primary Care Center. All rights reserved.
+              &copy; 2026 Gate City Primary Care Center. All rights reserved.
             </p>
           </div>
         </div>
