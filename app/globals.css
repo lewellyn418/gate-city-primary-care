@@ -162,35 +162,6 @@
   }
 }
 
-.mobile-header-banner {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .mobile-header-banner {
-    display: flex;
-    height: 112px;
-    width: 100%;
-    background: #ffffff;
-  }
-
-  .mobile-header-logo,
-  .mobile-header-appointment {
-    flex: 1;
-    background-image: url('/header-background.png');
-    background-repeat: no-repeat;
-    background-size: auto 112px;
-  }
-
-  .mobile-header-logo {
-    background-position: left center;
-  }
-
-  .mobile-header-appointment {
-    background-position: right center;
-  }
-}
-
 @media (max-width: 640px) {
   html,
   body {

@@ -40,12 +40,8 @@ export default function RootLayout({
             src="/header-background.png"
             alt="Gate City Primary Care Center with appointment information"
             style={{ display: 'block', width: '100%' }}
-            className="hidden h-auto md:block"
+            className="h-[88px] object-fill md:h-auto"
           />
-          <div className="flex h-[112px] w-full md:hidden" role="img" aria-label="Gate City Primary Care Center. Call for appointment: 336-579-2455.">
-            <div aria-hidden="true" style={{ flex: 1, backgroundImage: "url('/header-background.png')", backgroundRepeat: 'no-repeat', backgroundSize: 'auto 112px', backgroundPosition: 'left center' }} />
-            <div aria-hidden="true" style={{ flex: 1, backgroundImage: "url('/header-background.png')", backgroundRepeat: 'no-repeat', backgroundSize: 'auto 112px', backgroundPosition: 'right center' }} />
-          </div>
         </header>
 
         {children}
