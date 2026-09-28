@@ -164,6 +164,20 @@ export default function About() {
         </div>
       </section>
 
+      {/* Additional Team Member */}
+      <section style={{ padding: '0 16px 80px 16px', backgroundColor: '#ffffff' }}>
+        <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gap: '32px', alignItems: 'start' }} className="grid-cols-1 md:grid-cols-[300px_1fr] md:gap-[60px]">
+            <div>
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamen%20headshot-tHCdnZIvOWbOXMXpI6B7DNLYuNQJTO.png" alt="Karmen Bakare" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
+            </div>
+            <div>
+              <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', margin: 0 }}>Karmen Bakare</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Our Philosophy */}
       <section style={{ padding: '64px 16px', backgroundColor: '#f0f4f9', borderTop: '1px solid #e2e8f0', borderBottom: '1px solid #e2e8f0' }}>
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
