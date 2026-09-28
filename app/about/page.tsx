@@ -169,10 +169,15 @@ export default function About() {
         <div style={{ maxWidth: '80rem', margin: '0 auto' }}>
           <div style={{ display: 'grid', gap: '32px', alignItems: 'start' }} className="grid-cols-1 md:grid-cols-[300px_1fr] md:gap-[60px]">
             <div>
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamen%20headshot-tHCdnZIvOWbOXMXpI6B7DNLYuNQJTO.png" alt="Karmen Bakare" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamen%20headshot-tHCdnZIvOWbOXMXpI6B7DNLYuNQJTO.png" alt="Kamen Bakare" style={{ width: '100%', height: 'auto', borderRadius: '16px', boxShadow: '0 8px 24px rgba(0,0,0,0.12)', objectFit: 'cover' }} />
             </div>
             <div>
-              <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', margin: 0 }}>Karmen Bakare</h2>
+              <h2 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1a1a1a', margin: '0 0 24px 0' }}>Kamen Bakare</h2>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', color: '#4a5568', fontSize: '16px', lineHeight: '1.7' }}>
+                <p style={{ margin: 0 }}>Kamen Bakare holds a pharmacy degree from Wits University in Johannesburg, South Africa, and a business management diploma from Damelin School of Business in Cape Town. Following a 12-year career in pharmacy and pharmacy management, she emigrated with her husband to the U.S. in 2002 and stepped into her next major chapter of motherhood. She is a proud mom of two daughters attending Ivy League universities, the elder at Yale and the younger at Columbia.</p>
+                <p style={{ margin: 0 }}>Upon completing her pharmacy internship at Moses Cone Hospital in Greensboro, she transitioned into business management by co-founding and managing Gate City Primary Care Center alongside Dr. Bakare. Here, her dual expertise uniquely positioned her to integrate high-quality, compassionate patient care with strategic operational insight.</p>
+                <p style={{ margin: 0 }}>She strives to build community and establish shared responsibility between healthcare providers and patients, working as a team toward the common goal of health and wellness. Under her direction, the practice also performs a community service by training medical assistants and healthcare administrators to help build capacity throughout North Carolina.</p>
+              </div>
             </div>
           </div>
         </div>
